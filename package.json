@@ -1,0 +1,40 @@
+{
+  "name": "vidgen",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node setup.ts",
+    "voices": "node voices.ts",
+    "samples": "node samples.ts",
+    "studio": "remotion studio src/samples/index.tsx",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/alfa-slab-one": "^5.3.1",
+    "@fontsource/baloo-2": "^5.3.1",
+    "@fontsource/bangers": "^5.3.1",
+    "@fontsource/caveat-brush": "^5.3.1",
+    "@fontsource/comic-neue": "^5.3.1",
+    "@fontsource/fredoka": "^5.3.1",
+    "@fontsource/pixelify-sans": "^5.3.1",
+    "@fontsource/press-start-2p": "^5.3.1",
+    "@fontsource/special-elite": "^5.3.1",
+    "@fontsource/titan-one": "^5.3.1",
+    "@remotion/bundler": "^4.0.551",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/renderer": "^4.0.551",
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.188.0",
+    "misaki-js": "^0.2.0",
+    "onnxruntime-node": "^1.31.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551",
+    "three": "^0.188.0",
+    "typescript": "^7.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react-dom": "^19.3.0"
+  }
+}
