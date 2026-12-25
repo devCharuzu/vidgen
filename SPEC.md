@@ -59,4 +59,12 @@ Write how people talk: short sentences, common words, and one strong word in eac
 ## With each video
 
 - `video.mp4`, and `cover.png` with the same look in every series.
-- `post.txt`: a caption of at most 150 letters, one to five hashtags, and the sources. ⚙
+- `post.txt`: a caption, hashtags and the sources, ready to paste.
+
+### The caption
+
+- **Catchy first.** The first few words are a hook of their own: a twist, a small story or a dare. Never a summary of the video, and never "In this video".
+- It keeps the secret: it makes people want the answer, and does not give it away. It is as true as the video.
+- It ends with an easy question for the comments. ⚙ In a series it also says the part, such as "Part 2 of 5".
+- At most 150 letters ⚙, and at most one emoji ⚙. None is fine.
+- Three to five hashtags ⚙ that fit the subject of this video: one or two about the exact topic, one or two for the people who like it, and one broad one. No tags that have nothing to do with it, such as #fyp.

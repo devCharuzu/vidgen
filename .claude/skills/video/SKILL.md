@@ -60,4 +60,4 @@ This takes a few minutes. Run it in the background. Afterwards take some frames 
 
 ## 7. Hand over
 
-Send the user `video.mp4` and `cover.png`, and put the caption and hashtags in your message, ready to paste. Say in a sentence what you were unsure about, if anything. Add the video to `ideas.md`, then commit and push.
+Send the user `video.mp4` and `cover.png`, and put the caption and hashtags in your message, ready to paste, for every video without being asked. Write them by "The caption" in `SPEC.md`: catchy, with at most one emoji, and tags that fit the subject. Say in a sentence what you were unsure about, if anything. Add the video to `ideas.md`, then commit and push.

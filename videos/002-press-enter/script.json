@@ -38,8 +38,8 @@
     ]}
   ],
   "post": {
-    "caption": "Your AI agent isn’t just “thinking”. It’s looping. Part 1 of 5. What does yours get stuck on?",
-    "hashtags": ["coding", "aiagents", "learntocode", "softwareengineer", "techtok"]
+    "caption": "You hit Enter. Then what? Your AI agent isn’t just thinking, it’s running laps. 🔁 Part 1 of 5. What does yours get stuck on?",
+    "hashtags": ["aiagents", "coding", "claudecode", "learntocode", "techtok"]
   },
   "sources": [
     "Claude Code docs, How Claude Code works: gather context, take action, verify results; the phases blend, a bug fix cycles through them, a question may need only the first; Esc stops it in Claude Code. https://code.claude.com/docs/en/how-claude-code-works"

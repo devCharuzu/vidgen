@@ -30,8 +30,8 @@
     ]}
   ],
   "post": {
-    "caption": "Before you blame the AI, check this. Part 5 of 5. Which part should I open up next?",
-    "hashtags": ["aiagents", "coding", "softwareengineering", "learntocode", "techtok"]
+    "caption": "Same AI. Two tools. One feels like a genius. Check this before you blame the model. Part 5 of 5. What should I open up next?",
+    "hashtags": ["aiagents", "aitools", "coding", "softwareengineer", "techtok"]
   },
   "sources": [
     "Claude Code docs, How Claude Code works: models reason and tools act; the agentic harness is the layer around the model that provides the tools and manages the context it sees. https://code.claude.com/docs/en/how-claude-code-works",

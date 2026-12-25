@@ -19,7 +19,7 @@ export const hostRules = {
 	corner: {width: 330, top: 900},
 };
 
-export const limits = {shortest: 15, longest: 120, hookWords: 9, sceneSeconds: 13, wordsPerSecond: 3.6, caption: 150, hashtags: 5, title: 60};
+export const limits = {shortest: 15, longest: 120, hookWords: 9, sceneSeconds: 13, wordsPerSecond: 3.6, caption: 150, /** At most this many emojis in a caption. */ emojis: 1, fewestHashtags: 3, hashtags: 5, title: 60};
 
 export type Line = {
 	/** What he says, and what the captions show. `*so*` is a strong word. `[GIF](jif)` shows one thing and says another. */
@@ -69,7 +69,9 @@ export const problems = (script: Script, timeline?: Timeline): string[] => {
 	if (count(scenes[0]?.lines[0]?.say ?? '') > limits.hookWords) bad(`The first line is the hook. Keep it to ${limits.hookWords} words.`);
 	if (!script.sources?.length) bad('Say where the facts come from, in "sources".');
 	if (!post?.caption || post.caption.length > limits.caption) bad(`The post caption must have 1 to ${limits.caption} letters.`);
-	if ((post?.hashtags ?? []).length < 1 || post.hashtags.length > limits.hashtags) bad(`Use 1 to ${limits.hashtags} hashtags.`);
+	if ((post?.caption.match(/\p{Extended_Pictographic}/gu) ?? []).length > limits.emojis) bad(`The post caption may have at most ${limits.emojis} emoji.`);
+	if (post?.caption && !post.caption.includes('?')) bad('The post caption needs a question that people want to answer in the comments.');
+	if ((post?.hashtags ?? []).length < limits.fewestHashtags || post.hashtags.length > limits.hashtags) bad(`Use ${limits.fewestHashtags} to ${limits.hashtags} hashtags.`);
 	scenes.forEach((s, i) => {
 		if (!s.lines?.length) bad(`Scene ${i + 1} (${s.picture}) has no lines.`);
 		for (const key of Object.keys(s)) if (!['picture', 'place', 'host', 'enter', 'lines'].includes(key)) bad(`Scene ${i + 1} has "${key}", which does not exist. The size and place of the host cannot be changed: he is never the highlight.`);

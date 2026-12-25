@@ -40,8 +40,8 @@
     ]}
   ],
   "post": {
-    "caption": "More agents doesn’t always mean faster. Part 4 of 5. Who did you bet on?",
-    "hashtags": ["aiagents", "coding", "softwaredeveloper", "claudecode", "techtok"]
+    "caption": "1 AI agent vs 5. Same job. Then round two changes everything. Part 4 of 5. Be honest: who did you bet on?",
+    "hashtags": ["aiagents", "claudecode", "coding", "softwaredeveloper", "techtok"]
   },
   "sources": [
     "Claude Code docs, Subagents: each runs in its own context window, returns a summary, and spends tokens of its own. https://code.claude.com/docs/en/sub-agents",

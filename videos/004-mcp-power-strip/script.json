@@ -33,8 +33,8 @@
     ]}
   ],
   "post": {
-    "caption": "MCP in under a minute, no jargon. Part 3 of 5. What would you plug in first?",
-    "hashtags": ["mcp", "aiagents", "coding", "techexplained", "techtok"]
+    "caption": "Your AI can write code but can’t see your calendar. The fix? Think power strip. 🔌 Part 3 of 5. What would you plug in first?",
+    "hashtags": ["mcp", "aiagents", "techexplained", "coding", "techtok"]
   },
   "sources": [
     "Anthropic, Introducing the Model Context Protocol: an open standard; before it, every data source needed its own custom implementation. https://www.anthropic.com/news/model-context-protocol",

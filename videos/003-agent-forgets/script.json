@@ -35,8 +35,8 @@
     ]}
   ],
   "post": {
-    "caption": "Maybe it didn’t ignore you. Maybe it ran out of space. Part 2 of 5. What does your agent keep forgetting?",
-    "hashtags": ["coding", "aiagents", "claudecode", "programmingtips", "techtok"]
+    "caption": "“Never touch the database.” It touched the database. Here’s where your rule may have gone. Part 2 of 5. What does yours keep forgetting?",
+    "hashtags": ["aiagents", "claudecode", "programminghumor", "codingtips", "techtok"]
   },
   "sources": [
     "Claude Code docs, How Claude Code works: what fills the context window; the summary keeps requests and key code, early detailed instructions may be lost. https://code.claude.com/docs/en/how-claude-code-works",
