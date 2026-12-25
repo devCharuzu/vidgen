@@ -1,0 +1,47 @@
+{
+  "title": "What really happens after you press Enter",
+  "series": {"name": "Inside the Agent", "number": 1},
+  "cover": {"small": "Inside the Agent 1/5", "big": "WHAT IS IT\nDOING?"},
+  "scenes": [
+    {"picture": "Enter", "place": "grid", "host": "left", "lines": [
+      {"say": "You press *Enter*. Your coding agent goes *quiet*.", "do": "point"},
+      {"say": "So what is it *doing* in there?", "do": "think"}
+    ]},
+    {"picture": "Loop", "place": "night", "host": "off", "enter": "tear", "lines": [
+      {"say": "It’s running a *loop*, with three steps.", "pause": 0.35}
+    ]},
+    {"picture": "Gather", "place": "board", "host": "off", "enter": "slide", "lines": [
+      {"say": "Step one: gather *context*."},
+      {"say": "It runs your tests, reads the *error*, and finds the right *files*."}
+    ]},
+    {"picture": "Act", "place": "#2F7F86", "host": "left", "enter": "drop", "lines": [
+      {"say": "Step two: take *action*. It edits the *code*.", "do": "show", "pause": 0.3}
+    ]},
+    {"picture": "Verify", "place": "kraft", "host": "left", "enter": "slide", "lines": [
+      {"say": "Step three: *verify*. It runs the tests *again*.", "do": "three", "pause": 0.2}
+    ]},
+    {"picture": "Again", "place": "#7A5BA6", "host": "off", "enter": "tear", "lines": [
+      {"say": "Still *red*? Back around, with everything it just *learned*."},
+      {"say": "*Green*? It stops, and tells you what *changed*."}
+    ]},
+    {"picture": "Versus", "place": "grid", "host": "off", "enter": "drop", "lines": [
+      {"say": "A chatbot with no tools can only *talk*."},
+      {"say": "An agent can *act*, look at the result, and try *again*."}
+    ]},
+    {"picture": "Steer", "place": "hills", "host": "left", "enter": "slide", "lines": [
+      {"say": "And *you’re* in the loop too.", "do": "point"},
+      {"say": "You can *stop* it and *steer*, any time.", "do": "explain"}
+    ]},
+    {"picture": "Next", "place": "board", "host": "left", "enter": "drop", "lines": [
+      {"say": "Next episode: why it *forgets* what you told it.", "do": "think"},
+      {"say": "What does your agent get *stuck* on?", "do": "shrug"}
+    ]}
+  ],
+  "post": {
+    "caption": "Your AI agent isn’t just “thinking”. It’s looping. Part 1 of 5. What does yours get stuck on?",
+    "hashtags": ["coding", "aiagents", "learntocode", "softwareengineer", "techtok"]
+  },
+  "sources": [
+    "Claude Code docs, How Claude Code works: gather context, take action, verify results; the phases blend; Esc stops it. https://code.claude.com/docs/en/how-claude-code-works"
+  ]
+}

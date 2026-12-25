@@ -1,0 +1,51 @@
+{
+  "title": "1 agent vs 5 agents: who wins?",
+  "series": {"name": "Inside the Agent", "number": 4},
+  "cover": {"small": "Inside the Agent 4/5", "big": "1 VS 5\nWHO WINS?"},
+  "scenes": [
+    {"picture": "Versus", "place": "#7A5BA6", "host": "off", "lines": [
+      {"say": "One agent versus *five*."},
+      {"say": "Same job. Who *wins*?", "pause": 0.2}
+    ]},
+    {"picture": "RoundOne", "place": "grid", "host": "left", "enter": "tear", "lines": [
+      {"say": "Round *one*.", "do": "one"},
+      {"say": "Find everywhere this app handles *payments*.", "do": "point"}
+    ]},
+    {"picture": "Race", "place": "kraft", "host": "off", "enter": "slide", "lines": [
+      {"say": "The *solo* agent reads folder after folder, and its desk fills *up*."},
+      {"say": "The five *split* up. Each one gets a *clean* desk, and hands back one short *summary*."}
+    ]},
+    {"picture": "TeamWins", "place": "#2F7F86", "host": "left", "enter": "drop", "lines": [
+      {"say": "*Team* wins.", "do": "wow"},
+      {"say": "Those helpers are called *subagents*.", "do": "explain"}
+    ]},
+    {"picture": "RoundTwo", "place": "grid", "host": "left", "enter": "tear", "lines": [
+      {"say": "Round *two*. Five changes to one *file*,", "do": "two"},
+      {"say": "and each step needs the *last* one.", "do": "show", "pause": 0.2}
+    ]},
+    {"picture": "Idle", "place": "#C9675A", "host": "off", "enter": "slide", "lines": [
+      {"say": "Now four of them are just *standing* around."},
+      {"say": "*Solo* wins.", "pause": 0.3}
+    ]},
+    {"picture": "Rule", "place": "board", "host": "off", "enter": "drop", "lines": [
+      {"say": "So *split* the work when the pieces don’t depend on each other."},
+      {"say": "Keep it *together* when they do.", "pause": 0.2}
+    ]},
+    {"picture": "Tokens", "place": "night", "host": "left", "enter": "slide", "lines": [
+      {"say": "And remember, every *extra* agent uses its own *tokens*.", "do": "explain", "pause": 0.2}
+    ]},
+    {"picture": "Next", "place": "#5B9E6F", "host": "left", "enter": "tear", "lines": [
+      {"say": "Next episode: why the same AI feels *smarter* in a different tool.", "do": "think"},
+      {"say": "Who did *you* bet on?", "do": "point"}
+    ]}
+  ],
+  "post": {
+    "caption": "More agents doesn’t always mean faster. Part 4 of 5. Who did you bet on?",
+    "hashtags": ["aiagents", "coding", "softwaredeveloper", "claudecode", "techtok"]
+  },
+  "sources": [
+    "Claude Code docs, Subagents: each runs in its own context window, returns a summary, and spends tokens of its own. https://code.claude.com/docs/en/sub-agents",
+    "Anthropic, How and when to use subagents: good for independent work, not for steps that depend on each other or edits to one file. https://claude.com/blog/how-and-when-to-use-subagents-in-claude-code",
+    "The race shows the idea. It is not a benchmark, so the video gives no times."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "MCP explained with a power strip",
+  "series": {"name": "Inside the Agent", "number": 3},
+  "cover": {"small": "Inside the Agent 3/5", "big": "YOUR AI IS\nUNPLUGGED"},
+  "scenes": [
+    {"picture": "Loose", "place": "grid", "host": "left", "lines": [
+      {"say": "Your agent can write *code*.", "do": "point"},
+      {"say": "But it has no *idea* what’s in your calendar.", "do": "shrug"},
+      {"say": "Because nobody plugged it *in*.", "do": "explain"}
+    ]},
+    {"picture": "Tangle", "place": "#C9675A", "host": "off", "enter": "slide", "lines": [
+      {"say": "The old way: *custom* wiring for every pair."},
+      {"say": "Five apps, five services, up to *twenty-five* connections.", "pause": 0.2}
+    ]},
+    {"picture": "Strip", "place": "night", "host": "off", "enter": "drop", "lines": [
+      {"say": "I think of [MCP](M C P) as the *power* strip."},
+      {"say": "It’s short for Model Context Protocol, and it’s an *open* standard.", "pause": 0.15}
+    ]},
+    {"picture": "Ten", "place": "#2F7F86", "host": "off", "enter": "tear", "lines": [
+      {"say": "Each service makes one *plug*, called a server. Each app gets one *socket*."},
+      {"say": "Now it’s five *plus* five.", "pause": 0.3}
+    ]},
+    {"picture": "Through", "place": "kraft", "host": "left", "enter": "slide", "lines": [
+      {"say": "Through that plug, your agent gets *tools* to use, *data* to read, and ready-made *prompts*.", "do": "show", "pause": 0.2}
+    ]},
+    {"picture": "Warning", "place": "#29335C", "host": "off", "enter": "drop", "lines": [
+      {"say": "One *warning*. A plug carries real power."},
+      {"say": "Only connect servers you *trust*, and only give the access they *need*.", "pause": 0.2}
+    ]},
+    {"picture": "Next", "place": "#5B9E6F", "host": "left", "enter": "tear", "lines": [
+      {"say": "What would *you* plug in first?", "do": "point"},
+      {"say": "Next episode: one agent races *five*.", "do": "proud"}
+    ]}
+  ],
+  "post": {
+    "caption": "MCP in under a minute, no jargon. Part 3 of 5. What would you plug in first?",
+    "hashtags": ["mcp", "aiagents", "coding", "techexplained", "techtok"]
+  },
+  "sources": [
+    "Anthropic, Introducing the Model Context Protocol: an open standard; before it, every data source needed its own custom implementation. https://www.anthropic.com/news/model-context-protocol",
+    "MCP specification, Server overview: servers offer prompts, resources (data) and tools. https://modelcontextprotocol.io/specification/2025-11-25/server",
+    "Claude Code docs, MCP: verify that you trust each server before you connect it. https://code.claude.com/docs/en/mcp",
+    "The power strip is devCharles's own comparison, and 25 against 10 is simple counting (5 x 5 and 5 + 5), not a measurement."
+  ]
+}

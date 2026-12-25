@@ -1,0 +1,41 @@
+{
+  "title": "Same AI, different tool, different brain?",
+  "series": {"name": "Inside the Agent", "number": 5},
+  "cover": {"small": "Inside the Agent 5/5", "big": "SAME AI?\nSMARTER?"},
+  "scenes": [
+    {"picture": "Twins", "place": "grid", "host": "left", "lines": [
+      {"say": "Same AI model. Two different coding *tools*.", "do": "two"},
+      {"say": "One feels like a *genius*. Why?", "do": "wow"}
+    ]},
+    {"picture": "Car", "place": "#5B9E6F", "host": "off", "enter": "slide", "lines": [
+      {"say": "Because the model is only the *engine*."},
+      {"say": "Everything around it is the *car*. Developers call that the *harness*.", "pause": 0.2}
+    ]},
+    {"picture": "Parts", "place": "kraft", "host": "off", "enter": "drop", "lines": [
+      {"say": "The harness decides which *tools* it can use, what it gets to *see*, and what needs your *permission*.", "pause": 0.2}
+    ]},
+    {"picture": "Drive", "place": "#6FA8C9", "host": "off", "enter": "slide", "lines": [
+      {"say": "Same engine, different *car*, different *drive*.", "pause": 0.3}
+    ]},
+    {"picture": "Check", "place": "#29335C", "host": "left", "enter": "tear", "lines": [
+      {"say": "So before you *blame* the model, check the harness.", "do": "explain"},
+      {"say": "Can it find the right *files*? Can it run your *tests*? Are your rules written *down*?", "do": "show"}
+    ]},
+    {"picture": "Recap", "place": "board", "host": "off", "enter": "drop", "lines": [
+      {"say": "That’s the whole series in one line."},
+      {"say": "The model *thinks*. The harness lets it *act*.", "pause": 0.3}
+    ]},
+    {"picture": "End", "place": "#C9675A", "host": "left", "enter": "slide", "lines": [
+      {"say": "Follow, and tell me: which part should I open up *next*?", "do": "point"}
+    ]}
+  ],
+  "post": {
+    "caption": "Before you blame the AI, check this. Part 5 of 5. Which part should I open up next?",
+    "hashtags": ["aiagents", "coding", "softwareengineering", "learntocode", "techtok"]
+  },
+  "sources": [
+    "Claude Code docs, How Claude Code works: models reason and tools act; the agentic harness is the layer around the model that provides the tools and manages the context it sees. https://code.claude.com/docs/en/how-claude-code-works",
+    "Claude Code docs, Memory: settings rules decide what is allowed, whatever the model wants. https://code.claude.com/docs/en/memory",
+    "The engine and the car are a comparison. The video names no real product as better or worse."
+  ]
+}
