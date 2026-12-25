@@ -1,0 +1,52 @@
+{
+  "title": "Your phone is lying to you at 1%",
+  "series": {"name": "Case Files", "number": 1},
+  "cover": {"small": "Case File #001", "big": "THE 1%\nLIE"},
+  "scenes": [
+    {"picture": "Lie", "place": "hills", "host": "left", "lines": [
+      {"say": "Your phone is *lying* to you.", "do": "point"},
+      {"say": "It says one percent…", "do": "think"},
+      {"say": "but there’s still *power* left in there.", "do": "wow"}
+    ]},
+    {"picture": "Case", "place": "board", "host": "off", "enter": "drop", "lines": [
+      {"say": "So I opened a case."},
+      {"say": "Case number one: the one percent *lie*.", "pause": 0.2}
+    ]},
+    {"picture": "Guess", "place": "#2F7F86", "host": "off", "enter": "slide", "lines": [
+      {"say": "Clue one. That number is a *guess*."},
+      {"say": "A tiny chip counts the power going in, and the power going *out*."},
+      {"say": "Over time, it gets a little wrong."}
+    ]},
+    {"picture": "Empty", "place": "grid", "host": "left", "enter": "tear", "lines": [
+      {"say": "Clue two. Zero does *not* mean empty.", "do": "two"},
+      {"say": "When your phone shuts down, about *five* percent is usually still inside.", "do": "show"}
+    ]},
+    {"picture": "Hurt", "place": "night", "host": "off", "enter": "slide", "lines": [
+      {"say": "Why hide it? Because a *fully* empty battery gets hurt."},
+      {"say": "Drain it all the way, and it can lose some power for *good*."}
+    ]},
+    {"picture": "Cold", "place": "#6FA8C9", "host": "off", "enter": "drop", "lines": [
+      {"say": "Clue three. The *cold*."},
+      {"say": "In freezing weather, a phone can die with power still *showing*."}
+    ]},
+    {"picture": "Fix", "place": "kraft", "host": "left", "enter": "tear", "lines": [
+      {"say": "So here’s the fix. Skip the *full* drain.", "do": "explain"},
+      {"say": "Small *top-ups* are easier on your battery.", "do": "show"}
+    ]},
+    {"picture": "Closed", "place": "board", "host": "left", "enter": "drop", "lines": [
+      {"say": "Case *closed*.", "do": "proud"},
+      {"say": "Your phone wasn’t being mean. It was protecting *itself*.", "do": "explain"},
+      {"say": "What should I investigate *next*?", "do": "shrug"}
+    ]}
+  ],
+  "post": {
+    "caption": "Your phone isn’t at 0% when it says 0%. Case closed. What should devCharles investigate next?",
+    "hashtags": ["didyouknow", "phonetips", "techtok", "battery", "learnontiktok"]
+  },
+  "sources": [
+    "Battery University, BU-802c: How low can a battery be discharged? https://batteryuniversity.com/article/bu-802c-how-low-can-a-battery-be-discharged",
+    "Battery University, BU-808: How to prolong lithium-based batteries. https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries",
+    "Android Open Source Project, Device power: how phones measure charge. https://source.android.com/docs/core/power/device",
+    "CNBC, Your phone will turn off if it's too cold. https://www.cnbc.com/2019/01/31/your-phone-will-turn-off-if-its-too-cold-heres-how-to-keep-it-warm.html"
+  ]
+}

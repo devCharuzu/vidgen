@@ -5,12 +5,9 @@ import {fileURLToPath} from 'node:url';
 import {createBart, createG2P, createTagger, createTokenizer, Lexicon, normalize} from 'misaki-js';
 import ort from 'onnxruntime-node';
 import {host, type Voice} from '../src/identity.ts';
+import type {Phone, Word} from '../src/spec.ts';
 import {compress, db, filter, loudness, resample, SR, type Mono} from './dsp.ts';
 
-/** `strong` words are the ones between *stars* in the script. */
-export type Word = {text: string; strong: boolean; start: number; end: number};
-/** One speech sound, in the alphabet of the voice model. */
-export type Phone = {sound: string; stress: boolean; start: number; end: number};
 export type Said = {audio: Mono; words: Word[]; phones: Phone[]; length: number};
 
 /** The number the model knows each sound by: runs of sounds, each with the number of its first one. */
@@ -31,7 +28,7 @@ const load = async () => ({
 
 /**
  * Splits a line into the words people see and how each one is said. `*so*` is strong, and `[GIF](jif)` shows one thing and says another.
- * Between slashes are the sounds themselves, which is how Tagalog is written: `[kumusta](/kumustˈa/)`, with ˈ before the vowel that is stressed.
+ * Between slashes are the sounds themselves, for names and Tagalog words: `[kumusta](/kumustˈa/)`, with ˈ before the vowel that is stressed.
  */
 export const parse = (line: string) => {
 	let strong = false;
