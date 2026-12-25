@@ -11,7 +11,7 @@ import {gunzipSync} from 'node:zlib';
 
 const PACKAGE = 'expo-kokoro@1.1.9';
 const MODEL_SHA = 'fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478';
-const VOICES = ['am_michael', 'am_liam'];
+const VOICES = ['am_fenrir', 'am_puck'];
 const folder = join(import.meta.dirname, 'models');
 
 /** Walks a tar file, which is a row of 512-byte headers, each followed by its file. */

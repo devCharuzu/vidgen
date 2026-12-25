@@ -12,6 +12,6 @@ export const host = {
 	name: 'devCharles',
 	/** How the voice says the name, in every video. */
 	said: 'dev Charles',
-	/** "Chill": a man in his twenties, smooth and laid back. Chosen from six samples. */
-	voice: {mix: {am_michael: 0.75, am_liam: 0.25}, lift: 1.08, speed: 1.1} satisfies Voice,
+	/** "Story": a man, expressive, with ups and downs, made for telling a story. Number three of the six samples. */
+	voice: {mix: {am_fenrir: 0.85, am_puck: 0.15}, lift: 1.04, speed: 1.14} satisfies Voice,
 };

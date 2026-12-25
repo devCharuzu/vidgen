@@ -7,7 +7,7 @@ What every video of this channel has in common. The rules marked ⚙ are checked
 | | |
 | --- | --- |
 | **Name** | devCharles |
-| **Voice** | "Chill": a man in his twenties, smooth and laid back, not deep. It is set in [`src/identity.ts`](src/identity.ts). ⚙ |
+| **Voice** | "Story": a man, expressive, with ups and downs, made for telling a story. It is set in [`src/identity.ts`](src/identity.ts). ⚙ |
 | **Avatar** | devCharles as a paper puppet, always the whole body: backwards cream cap, square wire glasses, dark hair that flicks out at the sides, royal blue T-shirt, dark trousers, white sneakers. No mustache and no necklace. ⚙ |
 | **Style** | Cut paper: torn edges, letters from magazines, photos, pins, red string, stamps. |
 | **Music** | The channel's own tune, quiet under the voice. ⚙ |
