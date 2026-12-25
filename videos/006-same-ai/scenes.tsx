@@ -56,7 +56,7 @@ const Parts: React.FC = () => {
 		<>
 			<Put x={510} y={430} at={0.15} from="left"><Drawing width={760} height={450} box="-470 -450 940 480"><Car t={t} hood={52} /></Drawing></Put>
 			{beats.map((b, i) => <React.Fragment key={i}><Photo x={[245, 510, 785][i]} y={[880, 990, 880][i]} turn={[-5, 2, 5][i]} at={b - 0.2} from="bottom" width={245} height={270} colour={back[i]} caption={names[i]} pin><div style={{position: 'absolute', left: 32, top: 44, transform: `rotate(${Math.sin(t * 4 + i) * 5}deg)`}}><Cutout of={art[i]} size={180} /></div></Photo></React.Fragment>)}
-			{t > beats[2] + 0.35 ? <Label x={500} y={1330} at={beats[2] + 0.4} size={64} turn={-2} colour={paper.red} ink="#FFF8E7">the harness decides</Label> : null}
+			{t > beats[2] + 0.35 ? <Label x={500} y={1330} at={beats[2] + 0.4} size={64} turn={-2} colour={paper.red} ink="#FFF8E7">the harness controls it</Label> : null}
 		</>
 	);
 };

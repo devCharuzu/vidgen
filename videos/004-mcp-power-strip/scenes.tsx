@@ -41,7 +41,7 @@ const Tangle: React.FC = () => {
 			{t > apps - 0.2 ? <>
 				<Full>{Array.from({length: shown}, (_, k) => { const i = (k * 7) % 25, a = i % 5, b = Math.floor(i / 5), bend = (rand(i) - 0.5) * 260; return <Cord key={k} d={`M${COL[a]},${TOP + 40} C${COL[a] + bend},${TOP + 260} ${COL[b] - bend},${LOW - 260} ${COL[b]},${LOW - 10}`} colour={[...team, paper.red][(i * 5 + Math.floor(i / 5)) % 6]} wide={11} />; })}</Full>
 				<Rows t={t} first={apps - 0.15} second={serv - 0.2} sad={shown > 12} />
-				<Word x={540} y={300} at={up - 0.1} size={300} colour={shown > 20 ? paper.red : paper.navy}>{Math.max(1, shown)}</Word><Sound name="tick" at={up} /><Sound name="wrong" at={count + 0.4} volume={0.5} />
+				<Word x={540} y={300} at={up - 0.1} size={300} colour={shown > 20 ? paper.red : paper.navy}>{Math.max(1, shown)}</Word><Label x={860} y={330} at={up + 0.3} size={50} turn={4}>to build</Label><Sound name="tick" at={up} /><Sound name="wrong" at={count + 0.4} volume={0.5} />
 			</> : null}
 		</>
 	);
@@ -73,7 +73,7 @@ const Ten: React.FC = () => {
 			{wires.map((w) => t > w.at ? <div key={`${w.i}${w.low}`} style={{position: 'absolute', left: w.sx, top: w.y, transform: `translate(-50%,-50%) rotate(${w.low ? 0 : 180}deg)`}}><Drawing width={84} height={132} box="-52 -96 104 176" edge={4}><Plug colour={w.low ? paper.mustard : team[w.i]} /></Drawing></div> : null)}
 			{wires.map((w) => <Sound key={`${w.i}${w.low}`} name="pin" at={w.at + 0.28} volume={0.5} />)}
 			{t < plus - 0.5 ? <Label x={540} y={300} at={server - 0.05} size={84} turn={-2}>1 plug = 1 “server”</Label> : <Word x={540} y={300} at={plus - 0.5} size={300} colour={n === 10 ? '#5BB36B' : paper.red}>{n}</Word>}
-			<Sound name="ding" at={plus + 0.25} volume={0.7} />
+			<Label x={860} y={330} at={plus - 0.2} size={50} turn={4}>to build</Label><Sound name="ding" at={plus + 0.25} volume={0.7} />
 		</>
 	);
 };

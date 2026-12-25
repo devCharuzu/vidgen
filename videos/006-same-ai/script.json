@@ -8,11 +8,11 @@
       {"say": "One feels like a *genius*. Why?", "do": "wow"}
     ]},
     {"picture": "Car", "place": "#5B9E6F", "host": "off", "enter": "slide", "lines": [
-      {"say": "Because the model is only the *engine*."},
+      {"say": "A big reason: the model is only the *engine*."},
       {"say": "Everything around it is the *car*. Developers call that the *harness*.", "pause": 0.2}
     ]},
     {"picture": "Parts", "place": "kraft", "host": "off", "enter": "drop", "lines": [
-      {"say": "The harness decides which *tools* it can use, what it gets to *see*, and what needs your *permission*.", "pause": 0.2}
+      {"say": "The harness controls which *tools* it can use, what it gets to *see*, and what needs your *permission*.", "pause": 0.2}
     ]},
     {"picture": "Drive", "place": "#6FA8C9", "host": "off", "enter": "slide", "lines": [
       {"say": "Same engine, different *car*, different *drive*.", "pause": 0.3}

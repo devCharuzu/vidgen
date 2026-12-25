@@ -8,15 +8,15 @@
       {"say": "An hour later, it *touched* the database.", "do": "wow"}
     ]},
     {"picture": "Small", "place": "#2F7F86", "host": "off", "enter": "drop", "lines": [
-      {"say": "It didn’t *ignore* you. It ran out of *desk*."},
+      {"say": "Maybe it didn’t *ignore* you. Maybe it ran out of *desk*."},
       {"say": "Everything your agent works with sits in one space: the context *window*."}
     ]},
     {"picture": "Fill", "place": "kraft", "host": "off", "enter": "slide", "lines": [
-      {"say": "Your *messages*. Every *file* it opens. Every *command* it runs."},
+      {"say": "Your *messages*. Every *file* it opens. The *output* of every command."},
       {"say": "Same *desk*."}
     ]},
     {"picture": "Sweep", "place": "#5B9E6F", "host": "left", "enter": "tear", "lines": [
-      {"say": "When the desk fills *up*, the agent sweeps it all into a short *summary*.", "do": "explain", "pause": 0.3}
+      {"say": "When the desk is almost *full*, an agent like Claude Code sweeps the conversation into a short *summary*.", "do": "explain", "pause": 0.3}
     ]},
     {"picture": "Lost", "place": "night", "host": "off", "enter": "slide", "lines": [
       {"say": "The *big* picture survives."},
@@ -28,18 +28,20 @@
       {"say": "In Claude Code, that’s [CLAUDE.md](Claude dot M D).", "do": "point", "pause": 0.2}
     ]},
     {"picture": "Lock", "place": "#7A5BA6", "host": "off", "enter": "tear", "lines": [
-      {"say": "And if a rule can *never* be broken, block it with *permissions*, not words.", "pause": 0.2}
+      {"say": "And if a rule can *never* be broken, don’t just *ask*. Block it with *permissions*, and a read-only *login*.", "pause": 0.2}
     ]},
     {"picture": "Ask", "place": "grid", "host": "left", "enter": "slide", "lines": [
       {"say": "What does your agent keep *forgetting*? Tell me in the comments.", "do": "shrug"}
     ]}
   ],
   "post": {
-    "caption": "It didn’t ignore you. It ran out of space. Part 2 of 5. What does your agent keep forgetting?",
+    "caption": "Maybe it didn’t ignore you. Maybe it ran out of space. Part 2 of 5. What does your agent keep forgetting?",
     "hashtags": ["coding", "aiagents", "claudecode", "programmingtips", "techtok"]
   },
   "sources": [
     "Claude Code docs, How Claude Code works: what fills the context window; the summary keeps requests and key code, early detailed instructions may be lost. https://code.claude.com/docs/en/how-claude-code-works",
-    "Claude Code docs, Memory: CLAUDE.md is read at the start of every session, as guidance; settings rules are enforced. https://code.claude.com/docs/en/memory"
+    "Claude Code docs, Memory: CLAUDE.md is read at the start of every session, as guidance; settings rules are enforced. https://code.claude.com/docs/en/memory",
+    "Claude Code docs, Permissions: rules are enforced by Claude Code, not by the model, but a rule for one command is not a complete security boundary. https://code.claude.com/docs/en/permissions",
+    "Claude Code docs, MCP: use a read-only database user, so that queries cannot change data. https://code.claude.com/docs/en/mcp"
   ]
 }

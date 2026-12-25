@@ -9,7 +9,7 @@ const blinking = (t: number, seed = 0) => Math.sin(t * 2.7 + seed) > 0.965;
 const Runner: React.FC<{angle: number; r: number; t: number; mood?: React.ComponentProps<typeof Robot>['mood']; size?: number; walking?: boolean; flip?: boolean}> = ({angle, r, t, mood = 'work', size = 0.62, walking = true, flip}) => { const [x, y] = onTrack(angle, r); return <g transform={`translate(${x} ${y + 26}) scale(${size})`}><Robot mood={mood} look={walking ? (flip ? -1 : 1) : 0} walk={walking ? t * 16 : 0} left={walking ? 40 + Math.sin(t * 16) * 30 : 24} right={walking ? 40 - Math.sin(t * 16) * 30 : 24} blink={blinking(t)} /></g>; };
 
 const Enter: React.FC = () => {
-	const {t, said} = useScene(), hit = said('Enter'), quiet = said('quiet'), doing = said('doing'), press = go(t, hit - 0.12, 0.09) * (1 - go(t, hit + 0.3, 0.35)), shake = t > hit && t < hit + 0.35 ? Math.sin(t * 90) * 12 * (1 - (t - hit) / 0.35) : 0, up = go(t, quiet - 0.5, 0.5, 0, 1, inOut), peek = go(t, doing - 0.15, 0.5, 0, 1, inOut);
+	const {t, said} = useScene(), hit = said('Enter'), quiet = said('busy'), doing = said('doing'), press = go(t, hit - 0.12, 0.09) * (1 - go(t, hit + 0.3, 0.35)), shake = t > hit && t < hit + 0.35 ? Math.sin(t * 90) * 12 * (1 - (t - hit) / 0.35) : 0, up = go(t, quiet - 0.5, 0.5, 0, 1, inOut), peek = go(t, doing - 0.15, 0.5, 0, 1, inOut);
 	return (
 		<div style={{position: 'absolute', inset: 0, transform: `translate(${shake}px, ${-shake * 0.6}px)`}}>
 			<Ransom x={540} y={250} size={140} width={900} at={-1} out={quiet - 0.5} pace={0.02}>YOU PRESS</Ransom><Ransom x={540} y={430} size={200} width={860} at={hit - 0.1} out={quiet - 0.45} loud pace={0.02} seed={4}>ENTER</Ransom>
@@ -59,12 +59,12 @@ const Gather: React.FC = () => {
 };
 
 const Act: React.FC = () => {
-	const {t, said} = useScene(), action = said('action'), edits = said('edits'), code = said('code'), gone = go(t, edits, 0.4), typed = Math.floor(Math.max(0, t - edits - 0.2) * 40), right = 'if (typed === saved)';
+	const {t, said} = useScene(), action = said('action'), edits = said('edits'), code = said('code'), gone = go(t, edits, 0.4), typed = Math.floor(Math.max(0, t - edits - 0.2) * 40), right = 'if (hash(typed) === saved)';
 	return (
 		<>
 			<Step n={1} word="ACTION" at={action - 0.1} />
 			<Put x={560} y={640} at={0.25} from="right" turn={1}><Drawing width={880} height={520} box="-440 -260 880 520"><Screen width={860} height={500} title="login">
-				<g fontFamily={fonts.type} fontSize={50}><text x={-380} y={-110} fill="#8C93A8">// check the password</text><rect x={-400} y={-62} width={800} height={86} rx={10} fill={typed > 0 ? '#28523F' : '#5C2A33'} /><text x={-380} y={0} fill="#FFB3A8" opacity={1 - gone}>if (typed !== saved)</text><text x={-380} y={0} fill="#9BF0D0">{right.slice(0, typed)}</text><path d={`M-384,-16 h${590 * go(t, action, 0.35)}`} stroke={paper.red} strokeWidth={9} opacity={1 - gone} /><text x={-320} y={96} fill={CREAM}>open the door</text><text x={-380} y={188} fill="#8C93A8">// done</text></g>
+				<g fontFamily={fonts.type} fontSize={50}><text x={-380} y={-110} fill="#8C93A8">// check the password</text><rect x={-400} y={-62} width={800} height={86} rx={10} fill={typed > 0 ? '#28523F' : '#5C2A33'} /><text x={-380} y={0} fill="#FFB3A8" opacity={1 - gone}>if (hash(typed) !== saved)</text><text x={-380} y={0} fill="#9BF0D0">{right.slice(0, typed)}</text><path d={`M-384,-16 h${660 * go(t, action, 0.35)}`} stroke={paper.red} strokeWidth={9} opacity={1 - gone} /><text x={-320} y={96} fill={CREAM}>open the door</text><text x={-380} y={188} fill="#8C93A8">// done</text></g>
 			</Screen></Drawing></Put>
 			<Put x={690} y={1240} at={0.4} from="bottom"><Drawing width={420} height={500} box="-160 -350 320 372"><Robot mood="work" look={-0.4} blink={blinking(t)} left={24} right={t > edits - 0.2 ? 128 + Math.sin(t * 22) * 14 : 40} /></Drawing></Put>
 			<Put x={860} y={990 + (t > edits - 0.2 ? Math.sin(t * 22) * 14 : 0)} at={edits - 0.35} from="pop"><Drawing width={170} height={210} box="-54 -56 108 112"><Icon of={1} /></Drawing></Put>
@@ -86,7 +86,7 @@ const Verify: React.FC = () => {
 };
 
 const Again: React.FC = () => {
-	const {t, said} = useScene(), red = said('red'), back = said('Back'), learned = said('learned'), green = said('Green'), stops = said('stops'), changed = said('changed'), run = Math.max(0, Math.min(t, stops) - back + 0.1), angle = 150 + run * run * 40 + run * 200, end = 150 + (Math.min(stops, 99) - back + 0.1) ** 2 * 40 + (stops - back + 0.1) * 200, rest = go(t, stops, 0.4, 0, 1, inOut), final = angle + (t > stops ? rest * (Math.ceil((end - 90) / 360) * 360 + 90 - end) : 0), off = t > stops + 0.25;
+	const {t, said} = useScene(), red = said('red'), back = said('Back'), learned = said('learned'), green = said('Green'), stops = said('wraps'), changed = said('changed'), run = Math.max(0, Math.min(t, stops) - back + 0.1), angle = 150 + run * run * 40 + run * 200, end = 150 + (Math.min(stops, 99) - back + 0.1) ** 2 * 40 + (stops - back + 0.1) * 200, rest = go(t, stops, 0.4, 0, 1, inOut), final = angle + (t > stops ? rest * (Math.ceil((end - 90) / 360) * 360 + 90 - end) : 0), off = t > stops + 0.25;
 	return (
 		<>
 			{t < green - 0.15 ? <><Word x={540} y={285} at={red - 0.05} size={250} colour={paper.red} out={green - 0.4}>RED?</Word></> : <Word x={540} y={285} at={green} size={250} colour="#5BB36B">GREEN!</Word>}
@@ -121,14 +121,14 @@ const Steer: React.FC = () => {
 			<Label x={570} y={625} at={too - 0.1} size={92} turn={-4} colour={paper.blue} ink="#FFF8E7">+ you</Label>
 			<Put x={680} y={1220} at={said('You') - 0.15} from="bottom"><Drawing width={400} height={350} box="-250 -210 500 440"><Key press={press} colour={paper.red} side="#8E1712" width={400} height={300}><text y={38} textAnchor="middle" fontFamily={fonts.slab} fontSize={140} fill="#FFF8E7">Esc</text></Key></Drawing></Put>
 			<Put x={840} y={1130 + press * 34 - go(t, stop - 0.5, 0.4) * 30} at={stop - 0.55} from="right" turn={-24}><Cutout of="backhand index pointing down" size={210} /></Put>
-			<Sound name="thud" at={stop} /><Sound name="whoosh" at={steer} />
+			<Sound name="thud" at={stop} /><Sound name="whoosh" at={steer} /><Label x={650} y={1395} at={stop + 0.2} size={42} turn={-2}>the key in Claude Code</Label>
 			{t > steer ? <Marker kind="arrow" x={570} y={225} width={330} height={110} at={steer} flip colour={paper.red} thick={18} /> : null}
 		</>
 	);
 };
 
 const Next: React.FC = () => {
-	const {t, said} = useScene(), forgets = said('forgets'), told = said('told'), fall = go(t, forgets, 0.9, 0, 1, (u) => u * u), stuck = said('stuck');
+	const {t, said} = useScene(), forgets = said('forget'), told = said('told'), fall = go(t, forgets, 0.9, 0, 1, (u) => u * u), stuck = said('stuck');
 	return (
 		<>
 			<Ransom x={540} y={250} size={170} width={880} at={0.25} seed={5} pace={0.03}>NEXT UP</Ransom>

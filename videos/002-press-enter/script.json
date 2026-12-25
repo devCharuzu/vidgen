@@ -4,7 +4,7 @@
   "cover": {"small": "Inside the Agent 1/5", "big": "WHAT IS IT\nDOING?"},
   "scenes": [
     {"picture": "Enter", "place": "grid", "host": "left", "lines": [
-      {"say": "You press *Enter*. Your coding agent goes *quiet*.", "do": "point"},
+      {"say": "You press *Enter*. Your coding agent gets *busy*.", "do": "point"},
       {"say": "So what is it *doing* in there?", "do": "think"}
     ]},
     {"picture": "Loop", "place": "night", "host": "off", "enter": "tear", "lines": [
@@ -12,7 +12,7 @@
     ]},
     {"picture": "Gather", "place": "board", "host": "off", "enter": "slide", "lines": [
       {"say": "Step one: gather *context*."},
-      {"say": "It runs your tests, reads the *error*, and finds the right *files*."}
+      {"say": "For a bug, it runs your tests, reads the *error*, and finds the right *files*."}
     ]},
     {"picture": "Act", "place": "#2F7F86", "host": "left", "enter": "drop", "lines": [
       {"say": "Step two: take *action*. It edits the *code*.", "do": "show", "pause": 0.3}
@@ -21,8 +21,8 @@
       {"say": "Step three: *verify*. It runs the tests *again*.", "do": "three", "pause": 0.2}
     ]},
     {"picture": "Again", "place": "#7A5BA6", "host": "off", "enter": "tear", "lines": [
-      {"say": "Still *red*? Back around, with everything it just *learned*."},
-      {"say": "*Green*? It stops, and tells you what *changed*."}
+      {"say": "Still *red*? It usually goes *back* around, with everything it just *learned*."},
+      {"say": "*Green*? It *wraps* up, and tells you what *changed*."}
     ]},
     {"picture": "Versus", "place": "grid", "host": "off", "enter": "drop", "lines": [
       {"say": "A chatbot with no tools can only *talk*."},
@@ -33,7 +33,7 @@
       {"say": "You can *stop* it and *steer*, any time.", "do": "explain"}
     ]},
     {"picture": "Next", "place": "board", "host": "left", "enter": "drop", "lines": [
-      {"say": "Next episode: why it *forgets* what you told it.", "do": "think"},
+      {"say": "Next episode: why it can *forget* what you told it.", "do": "think"},
       {"say": "What does your agent get *stuck* on?", "do": "shrug"}
     ]}
   ],
@@ -42,6 +42,6 @@
     "hashtags": ["coding", "aiagents", "learntocode", "softwareengineer", "techtok"]
   },
   "sources": [
-    "Claude Code docs, How Claude Code works: gather context, take action, verify results; the phases blend; Esc stops it. https://code.claude.com/docs/en/how-claude-code-works"
+    "Claude Code docs, How Claude Code works: gather context, take action, verify results; the phases blend, a bug fix cycles through them, a question may need only the first; Esc stops it in Claude Code. https://code.claude.com/docs/en/how-claude-code-works"
   ]
 }

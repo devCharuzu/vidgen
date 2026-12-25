@@ -17,11 +17,11 @@
       {"say": "It’s short for Model Context Protocol, and it’s an *open* standard.", "pause": 0.15}
     ]},
     {"picture": "Ten", "place": "#2F7F86", "host": "off", "enter": "tear", "lines": [
-      {"say": "Each service makes one *plug*, called a server. Each app gets one *socket*."},
-      {"say": "Now it’s five *plus* five.", "pause": 0.3}
+      {"say": "Each service needs one *plug*, called a server. Each app gets one *socket*."},
+      {"say": "Now you build five *plus* five.", "pause": 0.3}
     ]},
     {"picture": "Through", "place": "kraft", "host": "left", "enter": "slide", "lines": [
-      {"say": "Through that plug, your agent gets *tools* to use, *data* to read, and ready-made *prompts*.", "do": "show", "pause": 0.2}
+      {"say": "Through that plug, your agent can get *tools* to use, *data* to read, and ready-made *prompts*.", "do": "show", "pause": 0.2}
     ]},
     {"picture": "Warning", "place": "#29335C", "host": "off", "enter": "drop", "lines": [
       {"say": "One *warning*. A plug carries real power."},
@@ -38,8 +38,8 @@
   },
   "sources": [
     "Anthropic, Introducing the Model Context Protocol: an open standard; before it, every data source needed its own custom implementation. https://www.anthropic.com/news/model-context-protocol",
-    "MCP specification, Server overview: servers offer prompts, resources (data) and tools. https://modelcontextprotocol.io/specification/2025-11-25/server",
-    "Claude Code docs, MCP: verify that you trust each server before you connect it. https://code.claude.com/docs/en/mcp",
+    "MCP specification, Server overview: servers can offer prompts, resources (data) and tools. https://modelcontextprotocol.io/specification/2025-11-25/server",
+    "Claude Code docs, MCP: servers can offer tools, resources and prompts; verify that you trust each server before you connect it. https://code.claude.com/docs/en/mcp",
     "The power strip is devCharles's own comparison, and 25 against 10 is simple counting (5 x 5 and 5 + 5), not a measurement."
   ]
 }

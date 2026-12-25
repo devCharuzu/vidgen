@@ -40,11 +40,11 @@ const Small: React.FC = () => {
 };
 
 const Fill: React.FC = () => {
-	const {t, said} = useScene(), beats = [said('messages'), said('file'), said('command')], same = said('Same'), total = 15;
+	const {t, said} = useScene(), beats = [said('messages'), said('file'), said('output')], same = said('Same'), total = 15;
 	const when = (i: number) => beats[Math.floor(i / 5)] - 0.12 + (i % 5) * 0.17, kinds = ['message', 'file', 'command'] as const, landed = Array.from({length: total}, (_, i) => go(t, when(i), 0.28)).reduce((a, b) => a + b, 0), level = 0.06 + (landed / total) * 0.9, shiver = level > 0.85 ? Math.sin(t * 50) * 4 : 0;
 	return (
 		<>
-			{(['messages', 'files', 'commands'] as const).map((w, i) => { const next = beats[i + 1] ?? same; return t > beats[i] - 0.1 && t < next - 0.1 ? <Ransom key={w} x={540} y={270} size={190} width={860} at={beats[i] - 0.1} seed={i * 5 + 1} pace={0.02}>{w.toUpperCase()}</Ransom> : null; })}
+			{(['messages', 'files', 'output'] as const).map((w, i) => { const next = beats[i + 1] ?? same; return t > beats[i] - 0.1 && t < next - 0.1 ? <Ransom key={w} x={540} y={270} size={190} width={860} at={beats[i] - 0.1} seed={i * 5 + 1} pace={0.02}>{w.toUpperCase()}</Ransom> : null; })}
 			<Ransom x={540} y={270} size={190} width={900} at={same - 0.05} loud pace={0.02}>SAME DESK</Ransom>
 			<Put x={470} y={940} from="none"><Drawing width={820} height={1040} box="-410 -700 820 1040"><g transform={`translate(${shiver} 0)`}><Desk width={720} tall={290} sign="context window" /><g transform="translate(-230 -84) rotate(-6)"><rect x={-86} y={-80} width={172} height={160} fill="#FFE169" {...s} strokeWidth={4} /><text textAnchor="middle" fontFamily={fonts.hand} fontSize={37} fill={INK} y={-8}>never touch<tspan x={0} dy={42}>the DB</tspan></text></g>
 				{Array.from({length: total}, (_, i) => { const p = go(t, when(i), 0.28, 0, 1, (u) => u * u), h = heap(i, 720); return p <= 0 ? null : <g key={i} transform={`translate(${h.x * 1.05} ${-80 - i * 27 - rand(i) * 14 - (1 - p) * 900}) rotate(${h.turn})`}><Sheet kind={kinds[Math.floor(i / 5)]} seed={i} /></g>; })}
@@ -57,13 +57,13 @@ const Fill: React.FC = () => {
 };
 
 const Sweep: React.FC = () => {
-	const {t, said} = useScene(), up = said('up'), sweeps = said('sweeps'), summary = said('summary'), p = go(t, sweeps - 0.05, 0.75, 0, 1, inOut), n = 14;
+	const {t, said} = useScene(), up = said('full'), sweeps = said('sweeps'), summary = said('summary'), p = go(t, sweeps - 0.05, 0.75, 0, 1, inOut), n = 14;
 	return (
 		<>
 			<Put x={650} y={950} from="none"><Drawing width={820} height={1080} box="-410 -720 820 1080"><Desk width={600} tall={300} sign="context window" />
 				{Array.from({length: n}, (_, i) => { const h = heap(i, 600), swept = Math.max(0, p * 1.7 - (h.x + 300) / 600 * 0.7); return <g key={i} transform={`translate(${h.x + swept * 1000} ${-84 - i * 24 - Math.sin(Math.min(1, swept) * 3.1) * 200}) rotate(${h.turn + swept * 260})`}><Sheet kind={h.kind} seed={i} /></g>; })}
 			</Drawing></Put>
-			{t > up - 0.2 && p < 0.6 ? <Word x={640} y={330} at={up - 0.1} size={240} turn={-3}>FULL!</Word> : null}
+			{t > up - 0.2 && p < 0.6 ? <Word x={530} y={330} at={up - 0.1} size={128} turn={-3}>almost full!</Word> : null}
 			{p > 0 && p < 1 ? <div style={{position: 'absolute', left: -240 + p * 1500, top: 830, transform: `translate(-50%,-50%) rotate(${-14 + p * 20}deg)`}}><Drawing width={900} height={240} box="-860 -120 960 240"><path d="M-840,40 L0,0" stroke={INK} strokeWidth={92} strokeLinecap="round" /><path d="M-840,40 L0,0" stroke="#C9CEDA" strokeWidth={76} strokeLinecap="round" /><circle r={78} fill={paper.mint} {...s} /></Drawing></div> : null}
 			<Sound name="whoosh" at={sweeps - 0.05} /><Sound name="slide" at={sweeps + 0.2} /><Sound name="ding" at={summary} volume={0.6} />
 			<Put x={650} y={1022} at={summary - 0.12} from="top" turn={-2}><div style={{width: 420, background: CREAM, padding: '26px 30px 22px', boxSizing: 'border-box', borderTop: `14px solid ${paper.red}`, fontFamily: fonts.type, color: INK}}><div style={{fontSize: 58, lineHeight: 1.1}}>Summary</div>{[90, 76, 84].map((w) => <div key={w} style={{height: 9, width: `${w}%`, background: '#A79F8C', marginTop: 22}} />)}</div></Put>
@@ -100,14 +100,14 @@ const Pinned: React.FC = () => {
 };
 
 const Lock: React.FC = () => {
-	const {t, said} = useScene(), never = said('never'), perms = said('permissions'), words = said('words'), shut = go(t, perms, 0.12), tug = t > perms + 0.1 ? Math.max(0, Math.sin((t - perms) * 6)) * 24 : 0;
+	const {t, said} = useScene(), never = said('never'), perms = said('permissions'), ask = said('ask'), login = said('login'), shut = go(t, perms, 0.12), tug = t > perms + 0.1 ? Math.max(0, Math.sin((t - perms) * 6)) * 24 : 0;
 	return (
 		<>
 			<Ransom x={540} y={280} size={190} width={860} at={never - 0.1} out={perms - 0.4} seed={9} pace={0.03}>NEVER EVER</Ransom><Ransom x={540} y={280} size={170} width={920} at={perms - 0.05} loud pace={0.02}>PERMISSIONS</Ransom>
 			<Put x={390} y={930} at={0.15} from="bottom"><Drawing width={680} height={800} box="-180 -400 360 425"><Database mood={shut > 0.5 ? 'happy' : 'scared'} t={t} /></Drawing></Put>
 			<Put x={390} y={1255} at={perms - 0.4} from="top" sound={false}><Drawing width={290} height={350} box="-120 -170 240 290"><path d={`M-62,-10 V-80 A62,62 0 0 1 62,-80 V${-10 - (1 - shut) * 46}`} fill="none" stroke={INK} strokeWidth={42} /><path d={`M-62,-10 V-80 A62,62 0 0 1 62,-80 V${-10 - (1 - shut) * 46}`} fill="none" stroke="#C9CEDA" strokeWidth={28} /><rect x={-104} y={-24} width={208} height={136} rx={24} fill={paper.mustard} {...s} /><circle cy={32} r={19} fill={INK} /><path d="M-9,36 L-14,80 H14 L9,36 Z" fill={INK} /></Drawing></Put><Sound name="stamp" at={perms} />
 			<Put x={812 - tug * 0.6} y={1190} at={never + 0.2} from="right"><Drawing width={330} height={430} box="-130 -345 260 360"><Robot mood={shut > 0.5 ? 'wow' : 'work'} look={-1} left={shut > 0.5 ? 130 : 90} right={shut > 0.5 ? 130 : 20} blink={blinking(t)} /></Drawing></Put>
-			<Note x={790} y={610} at={0.7} width={240} size={62} turn={7}>please don’t</Note>{t > words - 0.1 ? <Marker kind="cross" x={790} y={610} width={220} height={190} at={words - 0.05} thick={22} /> : null}
+			<Note x={790} y={610} at={0.7} width={240} size={62} turn={7}>please don’t</Note>{t > ask - 0.1 ? <Marker kind="cross" x={790} y={610} width={220} height={190} at={ask} thick={22} /> : null}<Label x={390} y={500} at={login - 0.3} size={66} turn={-3} colour={paper.green} ink="#FFF8E7">login: read only</Label>
 		</>
 	);
 };

@@ -16,7 +16,7 @@
       {"say": "The five *split* up. Each one gets a *clean* desk, and hands back one short *summary*."}
     ]},
     {"picture": "TeamWins", "place": "#2F7F86", "host": "left", "enter": "drop", "lines": [
-      {"say": "*Team* wins.", "do": "wow"},
+      {"say": "The *team* usually wins.", "do": "wow"},
       {"say": "Those helpers are called *subagents*.", "do": "explain"}
     ]},
     {"picture": "RoundTwo", "place": "grid", "host": "left", "enter": "tear", "lines": [
@@ -25,10 +25,10 @@
     ]},
     {"picture": "Idle", "place": "#C9675A", "host": "off", "enter": "slide", "lines": [
       {"say": "Now four of them are just *standing* around."},
-      {"say": "*Solo* wins.", "pause": 0.3}
+      {"say": "*Solo* usually wins.", "pause": 0.3}
     ]},
     {"picture": "Rule", "place": "board", "host": "off", "enter": "drop", "lines": [
-      {"say": "So *split* the work when the pieces don’t depend on each other."},
+      {"say": "So *split* big work when the pieces don’t depend on each other."},
       {"say": "Keep it *together* when they do.", "pause": 0.2}
     ]},
     {"picture": "Tokens", "place": "night", "host": "left", "enter": "slide", "lines": [
@@ -46,6 +46,7 @@
   "sources": [
     "Claude Code docs, Subagents: each runs in its own context window, returns a summary, and spends tokens of its own. https://code.claude.com/docs/en/sub-agents",
     "Anthropic, How and when to use subagents: good for independent work, not for steps that depend on each other or edits to one file. https://claude.com/blog/how-and-when-to-use-subagents-in-claude-code",
+    "Anthropic, How we built our multi-agent research system: strong on work with independent directions, a poor fit when agents depend on each other, and it uses many more tokens. https://www.anthropic.com/engineering/multi-agent-research-system",
     "The race shows the idea. It is not a benchmark, so the video gives no times."
   ]
 }
