@@ -1,0 +1,118 @@
+{
+  "title": "Bluetooth is named after a Viking king",
+  "series": {
+    "name": "Tech Fun Facts",
+    "number": 4
+  },
+  "cover": {
+    "small": "Tech Fun Facts #4",
+    "big": "BLUETOOTH\nIS A KING"
+  },
+  "scenes": [
+    {
+      "picture": "King",
+      "place": "#6FA8C9",
+      "host": "off",
+      "lines": [
+        {
+          "say": "Your earphones are named after a *Viking* king.",
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "picture": "Unite",
+      "place": "grid",
+      "host": "left",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "Harald *Bluetooth* ruled Denmark more than a *thousand* years ago.",
+          "do": "explain"
+        },
+        {
+          "say": "He’s known for *uniting* Denmark and Norway.",
+          "do": "show"
+        }
+      ]
+    },
+    {
+      "picture": "Meeting",
+      "place": "kraft",
+      "host": "off",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "Around 1996, tech companies wanted to unite *phones* and *computers*."
+        },
+        {
+          "say": "An Intel engineer said: call it Bluetooth. Just for *now*.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Stay",
+      "place": "board",
+      "host": "left",
+      "enter": "drop",
+      "lines": [
+        {
+          "say": "The *serious* names fell through.",
+          "do": "shrug"
+        },
+        {
+          "say": "So the temporary one *stayed*.",
+          "do": "thumb"
+        }
+      ]
+    },
+    {
+      "picture": "Runes",
+      "place": "night",
+      "host": "off",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "Now look at the *logo*. It’s two old runes. *H*… and *B*."
+        },
+        {
+          "say": "His *initials*, joined together.",
+          "pause": 0.4
+        }
+      ]
+    },
+    {
+      "picture": "End",
+      "place": "#5B9E6F",
+      "host": "left",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "Try to *unsee* that.",
+          "do": "proud"
+        },
+        {
+          "say": "Which tech name should I decode *next*?",
+          "do": "point",
+          "pause": 0.2
+        }
+      ]
+    }
+  ],
+  "post": {
+    "caption": "There’s a Viking king hiding in your phone, and you tap his initials every day. 👑 Which tech name should I decode next?",
+    "hashtags": [
+      "techfacts",
+      "bluetooth",
+      "vikings",
+      "historytok",
+      "didyouknow"
+    ]
+  },
+  "sources": [
+    "Bluetooth SIG, Origin of the name: King Harald, Intel’s Jim Kardach, a placeholder, the runes in the logo. https://www.bluetooth.com/about-us/bluetooth-origin/",
+    "Snopes, Bluetooth etymology (gives 1997 for the name). https://www.snopes.com/bluetooth-etymology/",
+    "Smithsonian Magazine, Why is Bluetooth called Bluetooth? https://www.smithsonianmag.com/smart-news/why-is-bluetooth-called-bluetooth-hint-vikings-16270647/"
+  ]
+}

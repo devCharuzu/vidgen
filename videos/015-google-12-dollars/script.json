@@ -1,0 +1,40 @@
+{
+  "title": "A man bought google.com for $12",
+  "series": {"name": "Tech Fun Facts", "number": 9},
+  "cover": {"small": "Tech Fun Facts #9", "big": "GOOGLE.COM\nFOR $12"},
+  "scenes": [
+    {"picture": "Cart", "place": "grid", "host": "left", "lines": [
+      {"say": "A man bought [google.com](google dot com) for *twelve* dollars.", "do": "wow"},
+      {"say": "And for about one *minute*, it was his.", "do": "point"}
+    ]},
+    {"picture": "Night", "place": "night", "host": "off", "enter": "slide", "lines": [
+      {"say": "It’s 2015. Sanmay Ved, who used to *work* at Google, is looking at domain names."},
+      {"say": "And [google.com](google dot com) says: *available*.", "pause": 0.2}
+    ]},
+    {"picture": "Pay", "place": "#5B9E6F", "host": "off", "enter": "drop", "lines": [
+      {"say": "He pays. Twelve dollars. It goes *through*."},
+      {"say": "Then, about a minute later, Google *cancels* it."}
+    ]},
+    {"picture": "Reward", "place": "kraft", "host": "left", "enter": "tear", "lines": [
+      {"say": "But they *rewarded* him for finding the problem.", "do": "explain"},
+      {"say": "[$6,006.13](six thousand and six dollars, and thirteen cents).", "do": "wow"}
+    ]},
+    {"picture": "Spell", "place": "#29335C", "host": "off", "enter": "slide", "lines": [
+      {"say": "Now look *closely*. If you squint, it *spells* Google.", "pause": 0.4}
+    ]},
+    {"picture": "Charity", "place": "#C9675A", "host": "off", "enter": "drop", "lines": [
+      {"say": "He gave it to *charity*. So Google *doubled* it.", "pause": 0.3}
+    ]},
+    {"picture": "End", "place": "board", "host": "left", "enter": "tear", "lines": [
+      {"say": "You own [google.com](google dot com) for one *minute*. What do you *do*?", "do": "point", "pause": 0.3}
+    ]}
+  ],
+  "post": {
+    "caption": "He got google.com for less than a pizza. Then the clock started. You have it for one minute: what do you do?",
+    "hashtags": ["techfacts", "google", "domainnames", "didyouknow", "learnontiktok"]
+  },
+  "sources": [
+    "CNBC, 2015: Sanmay Ved, a former Google employee, bought google.com for $12 through Google Domains; the sale was undone about a minute later. https://www.cnbc.com/2015/10/13/man-buys-google-domain-for-12-dollars-for-1-minute-gets-reward-gives-to-charity.html",
+    "NBC News, 2016, on Google's own report: the reward was $6,006.13, doubled when he gave it to charity. https://www.nbcnews.com/tech/tech-news/google-gave-much-money-guy-who-owned-google-com-minute-n506216"
+  ]
+}

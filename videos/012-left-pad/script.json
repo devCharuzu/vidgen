@@ -1,0 +1,126 @@
+{
+  "title": "11 deleted lines broke projects worldwide",
+  "series": {
+    "name": "Tech Fun Facts",
+    "number": 6
+  },
+  "cover": {
+    "small": "Tech Fun Facts #6",
+    "big": "11 LINES\nCHAOS"
+  },
+  "scenes": [
+    {
+      "picture": "Tower",
+      "place": "#6FA8C9",
+      "host": "off",
+      "lines": [
+        {
+          "say": "Someone deleted *eleven* lines of code."
+        },
+        {
+          "say": "And projects around the world stopped *building*.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "What",
+      "place": "grid",
+      "host": "left",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "The code was called *left-pad*.",
+          "do": "explain"
+        },
+        {
+          "say": "All it did was push text to the *right*, by adding spaces.",
+          "do": "show",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Hidden",
+      "place": "#7A5BA6",
+      "host": "off",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "But *thousands* of projects used it."
+        },
+        {
+          "say": "It was hidden *inside* other tools, which sat inside *other* tools.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Fight",
+      "place": "board",
+      "host": "left",
+      "enter": "drop",
+      "lines": [
+        {
+          "say": "Its author pulled it after a *fight* over the name of another package.",
+          "do": "shrug",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Red",
+      "place": "#29335C",
+      "host": "off",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "Suddenly, builds were *failing* everywhere. For about two and a half *hours*.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Back",
+      "place": "#5B9E6F",
+      "host": "off",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "The fix? The registry put his deleted code *back*."
+        },
+        {
+          "say": "A step it had never taken *before*.",
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "picture": "End",
+      "place": "kraft",
+      "host": "left",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "So, which tiny thing is holding *your* project together?",
+          "do": "point",
+          "pause": 0.3
+        }
+      ]
+    }
+  ],
+  "post": {
+    "caption": "One tiny block. One big tower. You know what happens next. Which tiny thing is holding your project together?",
+    "hashtags": [
+      "techfacts",
+      "javascript",
+      "programming",
+      "coding",
+      "programminghumor"
+    ]
+  },
+  "sources": [
+    "npm’s own report, kik, left-pad, and npm: many thousands of projects, 2.5 hours, restored from a backup. https://blog.npmjs.org/post/141577284765/kik-left-pad-and-npm",
+    "The Register, 2016: 11 lines, and an unprecedented step to bring them back. https://www.theregister.com/2016/03/23/npm_left_pad_chaos/"
+  ]
+}

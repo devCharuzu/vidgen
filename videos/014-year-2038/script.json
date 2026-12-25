@@ -1,0 +1,130 @@
+{
+  "title": "In 2038, some computers may think it’s 1901",
+  "series": {
+    "name": "Tech Fun Facts",
+    "number": 8
+  },
+  "cover": {
+    "small": "Tech Fun Facts #8",
+    "big": "2038 IS\n1901?"
+  },
+  "scenes": [
+    {
+      "picture": "Jump",
+      "place": "#29335C",
+      "host": "off",
+      "lines": [
+        {
+          "say": "In [2038](twenty thirty-eight), some computers could think it’s [1901](nineteen oh one).",
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "picture": "Seconds",
+      "place": "grid",
+      "host": "left",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "Many older systems tell time by counting *seconds*.",
+          "do": "explain"
+        },
+        {
+          "say": "They started in [1970](nineteen seventy).",
+          "do": "show",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Box",
+      "place": "kraft",
+      "host": "off",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "They keep that number in a small *box*."
+        },
+        {
+          "say": "And it only holds a little over two *billion*.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Full",
+      "place": "#C9675A",
+      "host": "off",
+      "enter": "drop",
+      "lines": [
+        {
+          "say": "January 19th, [2038](twenty thirty-eight). The box is *full*."
+        },
+        {
+          "say": "In Manila, it’s [11:14](eleven fourteen) in the *morning*.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Flip",
+      "place": "#C98F4E",
+      "host": "off",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "One second later, the number flips to *negative*."
+        },
+        {
+          "say": "And the clock jumps *back*, to December [1901](nineteen oh one).",
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "picture": "Calm",
+      "place": "#5B9E6F",
+      "host": "left",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "Don’t *panic*. Newer systems use a much *bigger* box.",
+          "do": "thumb"
+        },
+        {
+          "say": "The worry is old machines that nobody *updated*.",
+          "do": "explain"
+        }
+      ]
+    },
+    {
+      "picture": "End",
+      "place": "night",
+      "host": "left",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "Where will *you* be in [2038](twenty thirty-eight)?",
+          "do": "point",
+          "pause": 0.3
+        }
+      ]
+    }
+  ],
+  "post": {
+    "caption": "Set a reminder: January 19, 2038, 11:14 AM in Manila. Some old computers may time travel. Where will you be?",
+    "hashtags": [
+      "techfacts",
+      "y2k38",
+      "programming",
+      "computerscience",
+      "didyouknow"
+    ]
+  },
+  "sources": [
+    "Wikipedia, Year 2038 problem: a signed 32-bit clock ends at 03:14:07 UTC on 19 January 2038. https://en.wikipedia.org/wiki/Year_2038_problem",
+    "GNU Gnulib manual, Avoiding the year 2038 problem. https://www.gnu.org/software/gnulib/manual/html_node/Avoiding-the-year-2038-problem.html",
+    "Calculated for this video: one second later is 13 December 1901, 20:45:52 UTC. In Manila the box is full at 11:14:07."
+  ]
+}

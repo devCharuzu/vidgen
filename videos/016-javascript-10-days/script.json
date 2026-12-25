@@ -1,0 +1,119 @@
+{
+  "title": "JavaScript was first built in 10 days",
+  "series": {
+    "name": "Tech Fun Facts",
+    "number": 10
+  },
+  "cover": {
+    "small": "Tech Fun Facts #10",
+    "big": "BUILT IN\n10 DAYS"
+  },
+  "scenes": [
+    {
+      "picture": "Pot",
+      "place": "#C9675A",
+      "host": "off",
+      "lines": [
+        {
+          "say": "JavaScript was first built in just *ten* days."
+        },
+        {
+          "say": "And most *websites* still use it.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Rush",
+      "place": "grid",
+      "host": "left",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "May 1995. Netscape needs a simple language for its browser. *Fast*.",
+          "do": "explain"
+        },
+        {
+          "say": "Brendan Eich *cooks* up the first version in ten *days*.",
+          "do": "show",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Names",
+      "place": "board",
+      "host": "off",
+      "enter": "drop",
+      "lines": [
+        {
+          "say": "It wasn’t even called JavaScript. First, it was *Mocha*."
+        },
+        {
+          "say": "Then, *LiveScript*.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Java",
+      "place": "#2F7F86",
+      "host": "left",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "That December, it got a new name, to ride on *Java*, the hot new thing.",
+          "do": "point"
+        },
+        {
+          "say": "But they’re two *different* languages.",
+          "do": "shrug",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Fair",
+      "place": "kraft",
+      "host": "off",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "To be *fair*, ten days was only the *prototype*."
+        },
+        {
+          "say": "People have been adding to it ever *since*.",
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "picture": "End",
+      "place": "#7A5BA6",
+      "host": "left",
+      "enter": "drop",
+      "lines": [
+        {
+          "say": "So, what did *you* finish in ten days?",
+          "do": "point",
+          "pause": 0.3
+        }
+      ]
+    }
+  ],
+  "post": {
+    "caption": "Ten days in 1995. Still on your screen right now. 🍳 What’s the best thing you ever built in a rush?",
+    "hashtags": [
+      "techfacts",
+      "javascript",
+      "webdev",
+      "coding",
+      "computerhistory"
+    ]
+  },
+  "sources": [
+    "Axel Rauschmayer, Speaking JavaScript, chapter 4: ten days in May 1995; Mocha, LiveScript, then JavaScript. https://www.oreilly.com/library/view/speaking-javascript/9781449365028/ch04.html",
+    "InfoWorld, JavaScript creator ponders past, future: the December deal with Sun. https://www.infoworld.com/article/2653798/javascript-creator-ponders-past-future.html",
+    "W3Techs: JavaScript runs on 98.9% of all websites. https://w3techs.com/technologies/details/cp-javascript"
+  ]
+}

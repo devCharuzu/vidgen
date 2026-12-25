@@ -1,0 +1,126 @@
+{
+  "title": "The first computer bug was a real moth",
+  "series": {
+    "name": "Tech Fun Facts",
+    "number": 1
+  },
+  "cover": {
+    "small": "Tech Fun Facts #1",
+    "big": "THE FIRST\nBUG"
+  },
+  "scenes": [
+    {
+      "picture": "Hook",
+      "place": "#7A5BA6",
+      "host": "off",
+      "lines": [
+        {
+          "say": "The first computer bug was an actual *bug*."
+        },
+        {
+          "say": "But the story you’ve heard is *half* wrong.",
+          "pause": 0.15
+        }
+      ]
+    },
+    {
+      "picture": "Machine",
+      "place": "grid",
+      "host": "left",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "1947. Engineers at *Harvard* find a *moth*, stuck inside their giant computer.",
+          "do": "point",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Tape",
+      "place": "desk",
+      "host": "off",
+      "enter": "drop",
+      "lines": [
+        {
+          "say": "They *tape* it into the logbook, and write:"
+        },
+        {
+          "say": "first *actual* case of bug being found.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Joke",
+      "place": "#2F7F86",
+      "host": "left",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "That was the *joke*.",
+          "do": "thumb"
+        },
+        {
+          "say": "Engineers were already calling problems *bugs*.",
+          "do": "explain"
+        }
+      ]
+    },
+    {
+      "picture": "Edison",
+      "place": "kraft",
+      "host": "off",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "Thomas *Edison* did it in [1878](eighteen seventy-eight)."
+        },
+        {
+          "say": "Almost *seventy* years earlier.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Museum",
+      "place": "night",
+      "host": "off",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "And the logbook? The *Smithsonian* has it. With the *moth*.",
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "picture": "End",
+      "place": "board",
+      "host": "left",
+      "enter": "drop",
+      "lines": [
+        {
+          "say": "What’s the *weirdest* bug you ever found?",
+          "do": "point",
+          "pause": 0.3
+        }
+      ]
+    }
+  ],
+  "post": {
+    "caption": "The most famous bug in tech had wings. 🦋 And the story everyone tells about it is half wrong. What’s your weirdest bug?",
+    "hashtags": [
+      "techfacts",
+      "computerhistory",
+      "coding",
+      "programminghumor",
+      "didyouknow"
+    ]
+  },
+  "sources": [
+    "Smithsonian, National Museum of American History, Log Book With Computer Bug: the moth, the words, and that the book was probably not Grace Hopper’s. https://www.si.edu/object/log-book-computer-bug:nmah_334663",
+    "Computer History Museum, 9 September 1947. https://www.computerhistory.org/tdih/september/9/",
+    "IEEE Spectrum, Edison and the word bug: letters from 1878. https://spectrum.ieee.org/did-you-know-edison-coined-the-term-bug"
+  ]
+}

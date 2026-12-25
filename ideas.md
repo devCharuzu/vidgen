@@ -28,6 +28,23 @@ Send an idea in any form: a title, a question, a link, or two words. Facts are c
 | 4 | 1 agent vs 5 agents: who wins? | 005 | Made |
 | 5 | Same AI, different tool, different brain? | 006 | Made |
 
+## Tech Fun Facts
+
+*One surprising fact, told as a tiny story in 30 to 45 seconds.* Every video ends with its source on screen. The shared pieces are in `videos/tech-facts/art.tsx`. Post 5, 7 and 9 first: they need no coding knowledge.
+
+| # | Title | Video | State |
+| --- | --- | --- | --- |
+| 1 | The first computer bug was a real moth | 007 | Made |
+| 2 | The first webcam watched a coffee pot | 008 | Made |
+| 3 | Wi-Fi doesn’t stand for anything | 009 | Made |
+| 4 | Bluetooth is named after a Viking king | 010 | Made |
+| 5 | Human genes were renamed because of Excel | 011 | Made |
+| 6 | 11 deleted lines broke projects worldwide | 012 | Made |
+| 7 | The ILOVEYOU virus came from Manila | 013 | Made |
+| 8 | In 2038, some computers may think it’s 1901 | 014 | Made |
+| 9 | A man bought google.com for $12 | 015 | Made |
+| 10 | JavaScript was first built in 10 days | 016 | Made |
+
 ## Behind the Tap
 
 *What really happens when you tap, send or swipe.* Tech from a developer, without any code.

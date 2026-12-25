@@ -1,0 +1,42 @@
+{
+  "title": "The ILOVEYOU virus came from Manila",
+  "series": {"name": "Tech Fun Facts", "number": 7},
+  "cover": {"small": "Tech Fun Facts #7", "big": "THE VIRUS\nFROM MANILA"},
+  "scenes": [
+    {"picture": "Letter", "place": "#E98AA8", "host": "off", "lines": [
+      {"say": "This love letter *attacked* the world."},
+      {"say": "And it came from *Manila*.", "pause": 0.2}
+    ]},
+    {"picture": "Inbox", "place": "grid", "host": "left", "enter": "tear", "lines": [
+      {"say": "May 4th, 2000. An *email* arrives.", "do": "point"},
+      {"say": "The subject? I *love* you.", "do": "wow"}
+    ]},
+    {"picture": "Spread", "place": "#A3485E", "host": "off", "enter": "slide", "lines": [
+      {"say": "*Open* the letter, and it sends itself to *everyone* in your address book.", "pause": 0.2}
+    ]},
+    {"picture": "World", "place": "#6FA8C9", "host": "off", "enter": "drop", "lines": [
+      {"say": "It went around the world in *hours*."},
+      {"say": "Estimates run from a few *million* computers to around *fifty* million."}
+    ]},
+    {"picture": "Court", "place": "board", "host": "left", "enter": "slide", "lines": [
+      {"say": "The suspect was a Filipino computer *student*. But the charges were *dropped*.", "do": "explain"},
+      {"say": "The Philippines had no *law* against it yet.", "do": "shrug"}
+    ]},
+    {"picture": "Law", "place": "kraft", "host": "off", "enter": "drop", "lines": [
+      {"say": "A new law was signed the *next* month."},
+      {"say": "Too *late* to use on him.", "pause": 0.2}
+    ]},
+    {"picture": "End", "place": "night", "host": "left", "enter": "tear", "lines": [
+      {"say": "Be *honest*. Would *you* have opened it?", "do": "point", "pause": 0.3}
+    ]}
+  ],
+  "post": {
+    "caption": "The most dangerous “I love you” in history was sent from Manila. 💌 Be honest, would you have opened it?",
+    "hashtags": ["techfacts", "pinoytech", "philippines", "cybersecurity", "computerhistory"]
+  },
+  "sources": [
+    "Wikipedia, ILOVEYOU, and Kaspersky: released 4 May 2000, spread through Outlook address books; 2.5 million infected computers reported by 9 May, later totals up to about 50 million. https://www.kaspersky.com/blog/cybersecurity-history-iloveyou/45001/",
+    "Purdue University, The ILOVEYOU worm: a global crisis: around 45 million in ten days. https://cyber.tap.purdue.edu/blog/articles/the-iloveyou-worm-a-global-crisis",
+    "CBS News, Love bug suspect off the hook: charges dropped, the law came in June and does not look back. https://www.cbsnews.com/news/love-bug-suspect-off-the-hook"
+  ]
+}

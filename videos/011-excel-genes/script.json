@@ -1,0 +1,39 @@
+{
+  "title": "Human genes were renamed because of Excel",
+  "series": {"name": "Tech Fun Facts", "number": 5},
+  "cover": {"small": "Tech Fun Facts #5", "big": "EXCEL VS\nHUMAN DNA"},
+  "scenes": [
+    {"picture": "Ring", "place": "#C9675A", "host": "off", "lines": [
+      {"say": "Scientists *renamed* human genes because of Excel."},
+      {"say": "Yes. The *spreadsheet*.", "pause": 0.2}
+    ]},
+    {"picture": "March", "place": "grid", "host": "left", "enter": "tear", "lines": [
+      {"say": "There was a gene called [MARCH1](march one).", "do": "explain"},
+      {"say": "Type that into Excel, and it became the first of *March*.", "do": "point", "pause": 0.2}
+    ]},
+    {"picture": "Papers", "place": "board", "host": "off", "enter": "drop", "lines": [
+      {"say": "And it kept *happening*. A 2016 study checked papers with Excel gene lists."},
+      {"say": "About one in *five* had broken gene names."}
+    ]},
+    {"picture": "Rename", "place": "#2F7F86", "host": "left", "enter": "slide", "lines": [
+      {"say": "So the official naming group gave *in*.", "do": "shrug"},
+      {"say": "In 2020, MARCH1 became [MARCHF1](march F one). [27](twenty-seven) genes got *new* names.", "do": "show"}
+    ]},
+    {"picture": "Switch", "place": "night", "host": "off", "enter": "drop", "lines": [
+      {"say": "And three years later, Excel *finally* added a switch to turn it *off*.", "pause": 0.3}
+    ]},
+    {"picture": "End", "place": "kraft", "host": "left", "enter": "tear", "lines": [
+      {"say": "Human DNA *lost* to a spreadsheet.", "do": "proud"},
+      {"say": "What has *autocorrect* ruined for you?", "do": "point"}
+    ]}
+  ],
+  "post": {
+    "caption": "Excel picked a fight with human DNA. And won. 🧬 What’s the worst thing autocorrect ever did to you?",
+    "hashtags": ["techfacts", "excel", "genetics", "didyouknow", "learnontiktok"]
+  },
+  "sources": [
+    "Ziemann and others, Gene name errors are widespread in the scientific literature, Genome Biology 2016: about one-fifth of papers with Excel gene lists. https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-1044-7",
+    "The Register, 2020, and ThePrint: HGNC renamed 27 genes, MARCH1 became MARCHF1. https://www.theregister.com/2020/08/06/excel_gene_names/",
+    "The Register, October 2023: Excel gets a setting to turn automatic conversion off. https://www.theregister.com/software/2023/10/23/it-is-2023-and-excels-reign-of-date-horror-might-be-over/1340610"
+  ]
+}

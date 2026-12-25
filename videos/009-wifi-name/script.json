@@ -1,0 +1,117 @@
+{
+  "title": "Wi-Fi doesn’t stand for anything",
+  "series": {
+    "name": "Tech Fun Facts",
+    "number": 3
+  },
+  "cover": {
+    "small": "Tech Fun Facts #3",
+    "big": "WI-FI MEANS\nNOTHING"
+  },
+  "scenes": [
+    {
+      "picture": "Quiz",
+      "place": "#7A5BA6",
+      "host": "off",
+      "lines": [
+        {
+          "say": "[Wi-Fi](/wˈIfˌI/) doesn’t stand for *anything*."
+        },
+        {
+          "say": "Not even *wireless* fidelity.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Cafe",
+      "place": "grid",
+      "host": "left",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "Its real name was [IEEE 802.11b](I triple E, eight oh two, dot eleven B).",
+          "do": "explain"
+        },
+        {
+          "say": "Try asking a café for *that* password.",
+          "do": "shrug"
+        }
+      ]
+    },
+    {
+      "picture": "Ten",
+      "place": "board",
+      "host": "off",
+      "enter": "drop",
+      "lines": [
+        {
+          "say": "So the group behind it hired a *branding* company,"
+        },
+        {
+          "say": "and picked [Wi-Fi](/wˈIfˌI/) from a list of *ten* names.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Slogan",
+      "place": "#2F7F86",
+      "host": "left",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "Then some members got *nervous* that it meant nothing.",
+          "do": "think"
+        },
+        {
+          "say": "So they added a *slogan*: The Standard for Wireless *Fidelity*.",
+          "do": "show"
+        }
+      ]
+    },
+    {
+      "picture": "Quote",
+      "place": "night",
+      "host": "off",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "One of the founders later said it *plainly*."
+        },
+        {
+          "say": "It is not an acronym. There is no *meaning*.",
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "picture": "End",
+      "place": "#C9675A",
+      "host": "left",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "So, what did *you* think it stood for?",
+          "do": "point",
+          "pause": 0.3
+        }
+      ]
+    }
+  ],
+  "post": {
+    "caption": "You’ve said this word a thousand times and it means… nothing. Blame a slogan. What did you think Wi-Fi stood for?",
+    "hashtags": [
+      "techfacts",
+      "wifi",
+      "branding",
+      "didyouknow",
+      "learnontiktok"
+    ]
+  },
+  "sources": [
+    "Phil Belanger, a founding member of the Wi-Fi Alliance, on Boing Boing, 2005. https://boingboing.net/2005/11/08/wifi-isnt-short-for.html",
+    "Merriam-Webster, What does Wi-Fi really mean? https://www.merriam-webster.com/wordplay/what-does-wi-fi-really-mean",
+    "Mental Floss, What does Wi-Fi stand for? on the slogan. https://www.mentalfloss.com/posts/what-does-wi-fi-stand-for"
+  ]
+}

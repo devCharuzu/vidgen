@@ -1,0 +1,124 @@
+{
+  "title": "The first webcam watched a coffee pot",
+  "series": {
+    "name": "Tech Fun Facts",
+    "number": 2
+  },
+  "cover": {
+    "small": "Tech Fun Facts #2",
+    "big": "THE COFFEE\nCAM"
+  },
+  "scenes": [
+    {
+      "picture": "Cam",
+      "place": "#4A5A6A",
+      "host": "off",
+      "lines": [
+        {
+          "say": "The first webcam was made to watch *coffee*.",
+          "pause": 0.3
+        }
+      ]
+    },
+    {
+      "picture": "Walk",
+      "place": "grid",
+      "host": "left",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "Cambridge, 1991. About fifteen researchers *share* one coffee pot.",
+          "do": "explain"
+        },
+        {
+          "say": "You walk all the way there… and it’s *empty*.",
+          "do": "shrug"
+        }
+      ]
+    },
+    {
+      "picture": "Screen",
+      "place": "#2F7F86",
+      "host": "off",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "So they point a *camera* at it, and send the picture to everyone’s *screen*.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Grey",
+      "place": "kraft",
+      "host": "left",
+      "enter": "drop",
+      "lines": [
+        {
+          "say": "It was only black and *white*. But then, so is *coffee*.",
+          "do": "thumb",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Web",
+      "place": "night",
+      "host": "off",
+      "enter": "slide",
+      "lines": [
+        {
+          "say": "In 1993, it goes on the *web*. The very first *webcam*.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "Sold",
+      "place": "board",
+      "host": "off",
+      "enter": "drop",
+      "lines": [
+        {
+          "say": "In 2001, they switch it *off*."
+        },
+        {
+          "say": "The pot sells online for more than three *thousand* pounds.",
+          "pause": 0.2
+        }
+      ]
+    },
+    {
+      "picture": "End",
+      "place": "#C9675A",
+      "host": "left",
+      "enter": "tear",
+      "lines": [
+        {
+          "say": "And it wasn’t even the *original* pot.",
+          "do": "wow"
+        },
+        {
+          "say": "What would *you* point a camera at?",
+          "do": "point",
+          "pause": 0.2
+        }
+      ]
+    }
+  ],
+  "post": {
+    "caption": "Smart people will invent anything to avoid a walk. ☕ The first webcam had one job. What would you point yours at?",
+    "hashtags": [
+      "techfacts",
+      "webcam",
+      "coffeelover",
+      "computerhistory",
+      "didyouknow"
+    ]
+  },
+  "sources": [
+    "University of Cambridge, The Trojan Room Coffee Pot, and its timeline. https://www.cl.cam.ac.uk/coffee/qsf/timeline.html",
+    "Guinness World Records, First webcam: November 1993, switched off 22 August 2001. https://www.guinnessworldrecords.com/world-records/114885-first-webcam",
+    "The Register, 2001: sold for £3,350, and it was not the original pot but the one that lasted longest. https://www.theregister.com/2001/08/13/trojan_room_coffee_pot_sells/"
+  ]
+}
