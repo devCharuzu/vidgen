@@ -1,0 +1,130 @@
+{
+ "title": "You may have had a secret job online",
+ "series": {
+  "name": "Tech Fun Facts",
+  "number": 18
+ },
+ "cover": {
+  "small": "Tech Fun Facts #18",
+  "big": "YOU HAD A\nSECRET JOB"
+ },
+ "scenes": [
+  {
+   "picture": "Job",
+   "place": "#3E5C6B",
+   "host": "off",
+   "lines": [
+    {
+     "say": "You may have had a *secret* job online.",
+     "pause": 0.1
+    },
+    {
+     "say": "Typing out old *newspapers*.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Two",
+   "place": "grid",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "Remember typing two *wobbly* words to prove you’re human?",
+     "do": "two"
+    },
+    {
+     "say": "*One* word was the test.",
+     "do": "one",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Other",
+   "place": "#C98F4E",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "The *other* was scanned from an old book or *newspaper*."
+    },
+    {
+     "say": "And the computer couldn’t *read* it.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Same",
+   "place": "#5B9E6F",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "When enough people typed the *same* answer, the word was *solved*.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Books",
+   "place": "#8FC1D4",
+   "host": "left",
+   "enter": "drop",
+   "lines": [
+    {
+     "say": "In the first year, people solved over 440 *million* words.",
+     "do": "wow"
+    },
+    {
+     "say": "That’s like seventeen thousand six hundred *books*.",
+     "do": "explain",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Bird",
+   "place": "#7A5BA6",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "The man behind it, Luis von *Ahn*, later co-founded an app you may know: *Duolingo*.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "picture": "End",
+   "place": "night",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "So, how many did *you* type?",
+     "do": "point",
+     "pause": 0.35
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Every wobbly word you typed fixed an old book. How many did you do for free?",
+  "hashtags": [
+   "techfacts",
+   "captcha",
+   "internet",
+   "nostalgia",
+   "didyouknow"
+  ]
+ },
+ "sources": [
+  "Carnegie Mellon University, reCAPTCHA’s first year: over 440 million words, like 17,600 books. https://www.eurekalert.org/news-releases/746008",
+  "von Ahn et al., Science, 2008. https://doi.org/10.1126/science.1160379",
+  "Harvard Digital Innovation, on reCAPTCHA and Duolingo. https://d3.harvard.edu/platform-digit/?p=7533",
+  "This is about the old version with two words. Today’s tick boxes and pictures work differently."
+ ]
+}

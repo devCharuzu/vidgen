@@ -30,7 +30,7 @@ Send an idea in any form: a title, a question, a link, or two words. Facts are c
 
 ## Tech Fun Facts
 
-*One surprising fact, told as a tiny story in 30 to 45 seconds.* Every video ends with its source on screen. The shared pieces are in `videos/tech-facts/art.tsx`. Post 5, 7 and 9 first: they need no coding knowledge.
+*One surprising fact, told as a tiny story in 30 to 45 seconds.* Every video ends with its source on screen. The shared pieces are in `videos/tech-facts/art.tsx`. Post 5, 7 and 9 first: they need no coding knowledge. From the second ten, post 12 while it still feels like Christmas, then 13 while Voyager is in the news.
 
 | # | Title | Video | State |
 | --- | --- | --- | --- |
@@ -44,6 +44,16 @@ Send an idea in any form: a title, a question, a link, or two words. Facts are c
 | 8 | In 2038, some computers may think it’s 1901 | 014 | Made |
 | 9 | A man bought google.com for $12 | 015 | Made |
 | 10 | JavaScript was first built in 10 days | 016 | Made |
+| 11 | Nintendo is older than the airplane | 017 | Made |
+| 12 | The first text ever said “Merry Christmas” | 018 | Made |
+| 13 | Say hi to Voyager 1. Then wait two days. | 019 | Made |
+| 14 | Kodak built the first digital camera, then kept quiet | 020 | Made |
+| 15 | NASA lost a spacecraft to a units mix-up | 021 | Made |
+| 16 | Your internet crosses the bottom of the sea | 022 | Made |
+| 17 | The code that went to the Moon was woven | 023 | Made |
+| 18 | You may have had a secret job online | 024 | Made |
+| 19 | The first hard drive weighed over a ton | 025 | Made |
+| 20 | The first cell phone call was a flex | 026 | Made |
 
 ## Behind the Tap
 

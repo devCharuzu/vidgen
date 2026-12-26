@@ -1,0 +1,130 @@
+{
+ "title": "The code that went to the Moon was woven",
+ "series": {
+  "name": "Tech Fun Facts",
+  "number": 17
+ },
+ "cover": {
+  "small": "Tech Fun Facts #17",
+  "big": "CODE YOU\nCOULD TOUCH"
+ },
+ "scenes": [
+  {
+   "picture": "Woven",
+   "place": "#1D2340",
+   "host": "off",
+   "lines": [
+    {
+     "say": "The code that went to the Moon was *woven*.",
+     "pause": 0.1
+    },
+    {
+     "say": "By *hand*. Like cloth.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Factory",
+   "place": "desk",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "It’s the [1960s](nineteen sixties). In a factory in *Massachusetts*, women thread *wire* through tiny magnetic *rings*.",
+     "do": "explain",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Code",
+   "place": "#29335C",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "*Through* the ring means *one*."
+    },
+    {
+     "say": "*Around* the ring means *zero*. That’s the software.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Weeks",
+   "place": "grid",
+   "host": "left",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "One module took about eight *weeks* to make.",
+     "do": "explain"
+    },
+    {
+     "say": "So forget about a quick *update*.",
+     "do": "shrug",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Small",
+   "place": "#C98F4E",
+   "host": "off",
+   "enter": "drop",
+   "lines": [
+    {
+     "say": "The whole program fit in about seventy *kilobytes*."
+    },
+    {
+     "say": "That’s smaller than one *photo* on your phone.",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Moon",
+   "place": "#171C36",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "And in [1969](nineteen sixty-nine), it helped land *people* on the Moon.",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "picture": "End",
+   "place": "night",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "Would *you* have the patience?",
+     "do": "point",
+     "pause": 0.35
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "The most important knitting in history went to the Moon. Would you have the patience?",
+  "hashtags": [
+   "techfacts",
+   "apollo11",
+   "coding",
+   "womenintech",
+   "space"
+  ]
+ },
+ "sources": [
+  "Ken Shirriff, Software woven into wire: core rope and the Apollo Guidance Computer. https://www.righto.com/2019/07/software-woven-into-wire-core-rope-and.html",
+  "Science News, Core memory weavers made the Apollo missions possible. https://www.sciencenews.org/article/core-memory-weavers-navajo-apollo-raytheon-computer-nasa",
+  "IEEE Spectrum, Software as hardware: Apollo’s rope memory. https://spectrum.ieee.org/software-as-hardware-apollos-rope-memory",
+  "Calculated for this video: 36,864 words × 15 bits = 69 KB (72 KB with the bit that checks for errors), so “about seventy”.",
+  "Kept simple: later a machine moved the right ring into place, but a woman still threaded each wire."
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "title": "Nintendo is older than the airplane",
+ "series": {
+  "name": "Tech Fun Facts",
+  "number": 11
+ },
+ "cover": {
+  "small": "Tech Fun Facts #11",
+  "big": "OLDER THAN\nPLANES"
+ },
+ "scenes": [
+  {
+   "picture": "Older",
+   "place": "#8FC1D4",
+   "host": "off",
+   "lines": [
+    {
+     "say": "*Nintendo* is older than the *airplane*.",
+     "pause": 0.1
+    },
+    {
+     "say": "And it didn’t start with video *games*.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Kyoto",
+   "place": "kraft",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "Kyoto, Japan, [1889](eighteen eighty-nine). Fusajiro Yamauchi starts making flower *cards*, by hand.",
+     "do": "explain"
+    },
+    {
+     "say": "They’re called *[hanafuda](hah nah foo dah)*.",
+     "do": "show",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Hit",
+   "place": "#2F6B4F",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "*Gamblers* loved them."
+    },
+    {
+     "say": "And for *decades*, Nintendo just kept making cards.",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Shop",
+   "place": "#F2B8A0",
+   "host": "off",
+   "enter": "drop",
+   "lines": [
+    {
+     "say": "In [1959](nineteen fifty-nine), it even sold cards with *Disney* characters on them.",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Years",
+   "place": "grid",
+   "host": "left",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "*Toys* came in the [1960s](nineteen sixties). Video *games* came later.",
+     "do": "explain"
+    },
+    {
+     "say": "So for over *seventy* years, it was mostly a card company.",
+     "do": "wow",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "End",
+   "place": "#C9675A",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "And it *still* makes hanafuda today.",
+     "do": "thumb"
+    },
+    {
+     "say": "Have *you* ever played it?",
+     "do": "point",
+     "pause": 0.3
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "It spent 70+ years on card games before video games. Which Nintendo game did you play first?",
+  "hashtags": [
+   "techfacts",
+   "nintendo",
+   "gaming",
+   "hanafuda",
+   "didyouknow"
+  ]
+ },
+ "sources": [
+  "Nintendo, Company history: 1889, hanafuda in Kyoto; 1959, cards with Disney characters. https://www.nintendo.co.jp/corporate/en/history/index.html",
+  "The Strong National Museum of Play, on Nintendo’s card decks. https://artsandculture.google.com/asset/card-deck-dwekards/GwG2Azn_g3VkSg",
+  "Kotaku, Nintendo was founded 130 years ago today. https://kotaku.com/nintendo-was-founded-130-years-ago-today-1838353914"
+ ]
+}

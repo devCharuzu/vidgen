@@ -1,0 +1,121 @@
+{
+ "title": "Kodak built the first digital camera, then kept quiet",
+ "series": {
+  "name": "Tech Fun Facts",
+  "number": 14
+ },
+ "cover": {
+  "small": "Tech Fun Facts #14",
+  "big": "KODAK KEPT\nIT QUIET"
+ },
+ "scenes": [
+  {
+   "picture": "Quiet",
+   "place": "#7A5BA6",
+   "host": "off",
+   "lines": [
+    {
+     "say": "Kodak built the first digital camera. And kept *quiet*.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "picture": "Parts",
+   "place": "desk",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "It’s [1975](nineteen seventy-five). Steven *Sasson*, a young engineer, builds it from spare *parts*.",
+     "do": "explain",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Heavy",
+   "place": "#F3A712",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "It weighs over three and a half *kilos*, runs on sixteen *batteries*, and saves photos on a *cassette* tape.",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Slow",
+   "place": "#3E5C6B",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "Saving one photo takes twenty-three *seconds*."
+    },
+    {
+     "say": "In black and *white*. A hundred by a hundred *pixels*.",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Boss",
+   "place": "board",
+   "host": "left",
+   "enter": "drop",
+   "lines": [
+    {
+     "say": "He shows the *bosses*. They wonder: who would want to look at photos on a *TV*?",
+     "do": "shrug",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "picture": "Public",
+   "place": "#4C5B7A",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "He couldn’t talk about it in *public* until [2001](two thousand one)."
+    },
+    {
+     "say": "By then, digital cameras were already in *shops*.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "End",
+   "place": "night",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "Would *you* have said yes?",
+     "do": "point",
+     "pause": 0.35
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "They had the future in a box and asked, “Photos on a TV?” Would you have said yes?",
+  "hashtags": [
+   "techfacts",
+   "photography",
+   "kodak",
+   "invention",
+   "didyouknow"
+  ]
+ },
+ "sources": [
+  "IEEE Spectrum, The first digital camera: 3.6 kg, 16 batteries. https://spectrum.ieee.org/first-digital-camera-history",
+  "TechRadar, How Kodak invented the digital camera in 1975: 23 seconds to tape, and the bosses’ reaction. https://techradar.com/news/cameras/photography-video-capture/how-kodak-invented-the-digital-camera-in-1975-364822",
+  "Digital Camera World, on the silence until 2001. https://www.digitalcameraworld.com/cameras/digital-cameras/kodak-didnt-want-you-to-see-this-and-kept-this-revolutionary-camera-secret-for-25-years",
+  "Not said, because it is only a theory: that hiding this camera is what ended Kodak’s success."
+ ]
+}

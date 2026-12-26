@@ -1,0 +1,122 @@
+{
+ "title": "Say hi to Voyager 1. Then wait two days.",
+ "series": {
+  "name": "Tech Fun Facts",
+  "number": 13
+ },
+ "cover": {
+  "small": "Tech Fun Facts #13",
+  "big": "SAY HI.\nWAIT 2 DAYS"
+ },
+ "scenes": [
+  {
+   "picture": "Hi",
+   "place": "#1D2340",
+   "host": "off",
+   "lines": [
+    {
+     "say": "Say hi to *[Voyager 1](voyager one)*. Then wait *two* days.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "picture": "Small",
+   "place": "grid",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "It launched in [1977](nineteen seventy-seven). All its computers *together* hold under *seventy* kilobytes.",
+     "do": "explain"
+    },
+    {
+     "say": "That’s less than one *photo* on your phone.",
+     "do": "wow",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Day",
+   "place": "#171C36",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "In November [2026](twenty twenty-six), it got so far away that *light* needs a full *day* to reach it.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Hello",
+   "place": "#29335C",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "So a hello sent *today* arrives *tomorrow*."
+    },
+    {
+     "say": "And the reply gets here the day *after*.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Broke",
+   "place": "#7E8FB5",
+   "host": "left",
+   "enter": "drop",
+   "lines": [
+    {
+     "say": "Days before that, its *data* stopped.",
+     "do": "think"
+    },
+    {
+     "say": "So engineers *reset* a computer, *sixteen* billion miles away.",
+     "do": "explain"
+    },
+    {
+     "say": "And in December, the data came *back*!",
+     "do": "proud",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "End",
+   "place": "#171C36",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "Almost *fifty* years old, and still calling home.",
+     "do": "explain"
+    },
+    {
+     "say": "What would *you* say to it?",
+     "do": "point",
+     "pause": 0.3
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "49 years old, a full light-day away, and it still answers. What would you text Voyager 1?",
+  "hashtags": [
+   "techfacts",
+   "space",
+   "nasa",
+   "voyager1",
+   "astronomy"
+  ]
+ },
+ "sources": [
+  "NASA, Voyager 1 makes history reaching one light-day from Earth, 18 November 2026. https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
+  "Quartz, Voyager 1 resumes sending science data: stopped 14 November, reset 8 December, science data back 19 December 2026. https://qz.com/voyager-1-resumes-science-data-earth-interruption-122326",
+  "Hackaday, The Voyager 1 spacecraft returns science data again, 24 December 2026. https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
+  "Planetary Society, Computing in space: 69.63 KB. https://www.planetary.org/articles/computing-in-space-exploration-history"
+ ]
+}

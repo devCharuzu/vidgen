@@ -1,0 +1,118 @@
+{
+ "title": "NASA lost a spacecraft to a units mix-up",
+ "series": {
+  "name": "Tech Fun Facts",
+  "number": 15
+ },
+ "cover": {
+  "small": "Tech Fun Facts #15",
+  "big": "$125M UNITS\nMISTAKE"
+ },
+ "scenes": [
+  {
+   "picture": "Lost",
+   "place": "#1F1B33",
+   "host": "off",
+   "lines": [
+    {
+     "say": "NASA lost a Mars spacecraft to a units *mix-up*.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "picture": "Silence",
+   "place": "#2A2342",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "September [1999](nineteen ninety-nine). The Mars Climate *Orbiter* arrives, after nine *months* in space."
+    },
+    {
+     "say": "And then, *silence*.",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "picture": "Units",
+   "place": "board",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "One team’s software gave the push of its thrusters in *pounds*.",
+     "do": "one"
+    },
+    {
+     "say": "The other side expected *newtons*.",
+     "do": "two",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Wrong",
+   "place": "#3B3560",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "Nobody *caught* it."
+    },
+    {
+     "say": "So for months, those small pushes were counted *wrong*, by more than *four* times.",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Low",
+   "place": "#2A2342",
+   "host": "off",
+   "enter": "drop",
+   "lines": [
+    {
+     "say": "It should have passed [226](two hundred twenty-six) kilometres above *Mars*."
+    },
+    {
+     "say": "It came in at about [57](fifty-seven). Way too *low*.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "picture": "End",
+   "place": "board",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "That’s a *125* million dollar spacecraft. So your teacher was right: always write the *units*.",
+     "do": "explain"
+    },
+    {
+     "say": "Who still *forgets*?",
+     "do": "point",
+     "pause": 0.3
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "The most expensive units mistake in space. Who still forgets to write theirs?",
+  "hashtags": [
+   "techfacts",
+   "nasa",
+   "mars",
+   "engineering",
+   "math"
+  ]
+ },
+ "sources": [
+  "NASA, Mars Climate Orbiter Mishap Investigation Board report, 1999: the factor 4.45, 226 km planned, about 57 km actual. https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf",
+  "NASA safety message, The Mars Climate Orbiter mishap: the checks that should have found the error failed too. https://sma.nasa.gov/docs/default-source/safety-messages/safetymessage-2009-08-01-themarsclimateorbitermishap.pdf",
+  "CNN, 1999, archived by NCES: a $125 million orbiter. https://nces.ed.gov/pubs2009/metadata/exhibit1_1.asp"
+ ]
+}

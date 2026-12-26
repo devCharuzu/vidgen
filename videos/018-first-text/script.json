@@ -1,0 +1,122 @@
+{
+ "title": "The first text ever said “Merry Christmas”",
+ "series": {
+  "name": "Tech Fun Facts",
+  "number": 12
+ },
+ "cover": {
+  "small": "Tech Fun Facts #12",
+  "big": "THE FIRST\nTEXT EVER"
+ },
+ "scenes": [
+  {
+   "picture": "First",
+   "place": "#29435C",
+   "host": "off",
+   "lines": [
+    {
+     "say": "The first text message ever said: Merry *Christmas*.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "picture": "Neil",
+   "place": "board",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "December 3rd, [1992](nineteen ninety-two). Neil *Papworth* is an engineer in *England*. He’s [22](twenty-two).",
+     "do": "explain",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Send",
+   "place": "#C98F4E",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "Phones couldn’t *type* messages yet."
+    },
+    {
+     "say": "So he writes it on a *computer*. And *sends* it.",
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "picture": "Party",
+   "place": "#9C3B3B",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "It lands on the phone of Richard *Jarvis*, a Vodafone director, at the office Christmas *party*.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Heavy",
+   "place": "grid",
+   "host": "left",
+   "enter": "drop",
+   "lines": [
+    {
+     "say": "That phone weighed over two *kilos*.",
+     "do": "wow"
+    },
+    {
+     "say": "And he couldn’t *reply*. It could only *receive*.",
+     "do": "shrug",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Call",
+   "place": "#2F7F86",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "So somebody at the party had to *call*, just to say: it *worked*!",
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "picture": "End",
+   "place": "night",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "What was the last text *you* sent?",
+     "do": "point",
+     "pause": 0.3
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "The first text ever was a Merry Christmas, and he couldn’t even reply 🎄 Who gets your next one?",
+  "hashtags": [
+   "techfacts",
+   "merrychristmas",
+   "throwback",
+   "phones",
+   "didyouknow"
+  ]
+ },
+ "sources": [
+  "Vodafone, 25 years of the text message. https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message",
+  "NPR, The first text message celebrates 25 years. https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years",
+  "CBC, It didn’t feel momentous at all, says the developer who sent it. https://www.cbc.ca/news/science/text-message-anniversary-1.4430659",
+  "Kept simple: a Vodafone engineer may have sent the word “test” during development. “Merry Christmas” is the official first."
+ ]
+}

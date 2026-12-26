@@ -1,0 +1,131 @@
+{
+ "title": "The first cell phone call was a flex",
+ "series": {
+  "name": "Tech Fun Facts",
+  "number": 20
+ },
+ "cover": {
+  "small": "Tech Fun Facts #20",
+  "big": "FIRST CALL?\nA FLEX"
+ },
+ "scenes": [
+  {
+   "picture": "Flex",
+   "place": "#E4875E",
+   "host": "off",
+   "lines": [
+    {
+     "say": "The first cell phone call was a *flex*.",
+     "pause": 0.1
+    },
+    {
+     "say": "It went to a *rival*.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "picture": "Street",
+   "place": "#8FC1D4",
+   "host": "left",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "New York, April 3rd, [1973](nineteen seventy-three). Martin *Cooper* of Motorola has a phone like a *brick*.",
+     "do": "explain",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Dial",
+   "place": "#29335C",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "He calls Joel *Engel*, at *Bell* Labs."
+    },
+    {
+     "say": "Both companies were *racing* to build this.",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Says",
+   "place": "#5B9E6F",
+   "host": "off",
+   "enter": "drop",
+   "lines": [
+    {
+     "say": "And he says: I’m calling you from a real, *handheld* cell phone.",
+     "pause": 0.35
+    }
+   ]
+  },
+  {
+   "picture": "Hush",
+   "place": "#7E8FB5",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "Cooper says the line went *quiet*.",
+     "do": "rest",
+     "pause": 0.5
+    },
+    {
+     "say": "And that Engel doesn’t even *remember* the call.",
+     "do": "shrug",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Charge",
+   "place": "#C9675A",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "The phone weighed over a *kilo*."
+    },
+    {
+     "say": "Half an hour of *talking*, then ten *hours* to charge.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "End",
+   "place": "night",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "Who would *you* call first?",
+     "do": "point",
+     "pause": 0.35
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "He built the future, then called his rival to say so. Who would you have called first?",
+  "hashtags": [
+   "techfacts",
+   "phones",
+   "history",
+   "motorola",
+   "didyouknow"
+  ]
+ },
+ "sources": [
+  "CNN via 6abc, on the first call 50 years later: Cooper’s own account. https://6abc.com/post/martin-cooper-first-cell-phone-call-motorola-april-3/13077296/",
+  "NPR, 50 years ago, Martin Cooper made the first cell phone call. https://npr.org/2023/04/03/1167815751/50-years-ago-martin-cooper-made-the-first-cell-phone-call",
+  "AARP, First cell phone call. https://www.aarp.org/politics-society/history/info-2018/first-cell-phone-call.html",
+  "Boca Raton Observer, The dawn of the mobile era. https://bocaratonobserver.com/culture/buzz/the-dawn-of-the-mobile-era/",
+  "Exactly: the first public call from a handheld cell phone. Car phones already existed."
+ ]
+}

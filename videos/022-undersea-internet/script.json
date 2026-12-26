@@ -1,0 +1,129 @@
+{
+ "title": "Your internet crosses the bottom of the sea",
+ "series": {
+  "name": "Tech Fun Facts",
+  "number": 16
+ },
+ "cover": {
+  "small": "Tech Fun Facts #16",
+  "big": "INTERNET IS\nUNDERWATER"
+ },
+ "scenes": [
+  {
+   "picture": "Sea",
+   "place": "#8FC9DD",
+   "host": "off",
+   "lines": [
+    {
+     "say": "Your internet doesn’t come from *space*.",
+     "pause": 0.1
+    },
+    {
+     "say": "It crosses the bottom of the *sea*.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "picture": "Ninety",
+   "place": "#1F5673",
+   "host": "left",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "About [99](ninety-nine) *percent* of the data between continents travels through *cables* on the ocean floor.",
+     "do": "explain",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Hose",
+   "place": "#7FB7A6",
+   "host": "off",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "In deep water, a cable is about as thick as a garden *hose*."
+    },
+    {
+     "say": "The *glass* inside is as thin as *hair*.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Earth",
+   "place": "#29335C",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "There are about [1.7](one point seven) *million* kilometres of them."
+    },
+    {
+     "say": "Enough to go around the *Earth* over *forty* times.",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Shark",
+   "place": "#1F5673",
+   "host": "left",
+   "enter": "drop",
+   "lines": [
+    {
+     "say": "And no, *sharks* aren’t the ones breaking them.",
+     "do": "shrug"
+    },
+    {
+     "say": "It’s mostly *fishing* and *anchors*.",
+     "do": "explain",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Ship",
+   "place": "#8FC9DD",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "It happens around two *hundred* times a year. Then special *ships* go out and *fix* them.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "End",
+   "place": "#1F5673",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "Did *you* think it was satellites?",
+     "do": "point",
+     "pause": 0.35
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "You’re watching this through a wet cable. Did you think it was satellites?",
+  "hashtags": [
+   "techfacts",
+   "internet",
+   "ocean",
+   "submarinecables",
+   "didyouknow"
+  ]
+ },
+ "sources": [
+  "ITU, Submarine cable resilience: about 99% of intercontinental traffic, around 200 faults a year, over 80% from fishing and anchoring. https://www.itu.int/en/mediacentre/backgrounders/Pages/submarine-cable-resilience.aspx",
+  "UN News, Invisible highways, February 2026: 1.7 million km. https://news.un.org/en/story/2026/02/1166867",
+  "TeleGeography, on the 99% figure. https://blog.telegeography.com/2023-mythbusting-part-3",
+  "Calculated for this video: 1,700,000 km ÷ 40,075 km around the Earth = 42."
+ ]
+}

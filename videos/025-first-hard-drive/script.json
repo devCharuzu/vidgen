@@ -1,0 +1,125 @@
+{
+ "title": "The first hard drive weighed over a ton",
+ "series": {
+  "name": "Tech Fun Facts",
+  "number": 19
+ },
+ "cover": {
+  "small": "Tech Fun Facts #19",
+  "big": "1 TON =\nUNDER 4 MB"
+ },
+ "scenes": [
+  {
+   "picture": "Ton",
+   "place": "#F3A712",
+   "host": "off",
+   "lines": [
+    {
+     "say": "The first hard drive weighed over a *ton*.",
+     "pause": 0.1
+    },
+    {
+     "say": "And held less than *four* megabytes.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Fridge",
+   "place": "grid",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "It’s [1956](nineteen fifty-six). IBM ships a machine the size of two *fridges*.",
+     "do": "explain",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Disks",
+   "place": "#3E5C6B",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "Inside: *fifty* spinning disks, each about sixty *centimetres* wide.",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Rent",
+   "place": "#5B9E6F",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "Companies *rented* it, for seven hundred fifty *dollars* a month.",
+     "pause": 0.25
+    }
+   ]
+  },
+  {
+   "picture": "Cards",
+   "place": "kraft",
+   "host": "left",
+   "enter": "drop",
+   "lines": [
+    {
+     "say": "But it was a huge *deal*.",
+     "do": "explain"
+    },
+    {
+     "say": "It could replace over sixty *thousand* punch cards.",
+     "do": "wow",
+     "pause": 0.2
+    }
+   ]
+  },
+  {
+   "picture": "Today",
+   "place": "#29335C",
+   "host": "off",
+   "enter": "slide",
+   "lines": [
+    {
+     "say": "Today, a one *terabyte* drive fits in your *pocket*."
+    },
+    {
+     "say": "That’s over 250 *thousand* of these machines.",
+     "pause": 0.3
+    }
+   ]
+  },
+  {
+   "picture": "End",
+   "place": "night",
+   "host": "left",
+   "enter": "tear",
+   "lines": [
+    {
+     "say": "So what is filling up *your* storage?",
+     "do": "point",
+     "pause": 0.35
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Over a ton, and it couldn’t hold one video from your phone. What’s eating your storage?",
+  "hashtags": [
+   "techfacts",
+   "computerhistory",
+   "harddrive",
+   "throwback",
+   "ibm"
+  ]
+ },
+ "sources": [
+  "Computer History Museum, 1956: first commercial hard disk drive shipped. Over a ton, 50 disks of 24 inches, 5 million characters = 3.75 MB = 62,500 cards, $750 a month. https://www.computerhistory.org/storageengine/first-commercial-hard-disk-drive-shipped/",
+  "Tom’s Hardware, on the RAMAC 350. https://www.tomshardware.com/pc-components/hdds/ibm-announced-the-worlds-first-hdd-the-3-75mb-ramac-350-disk-storage-unit-69-years-ago-today-unit-weighed-more-than-a-ton-50-platters-ran-at-1-200-rpm",
+  "Calculated for this video: 1 TB ÷ 3.75 MB = 266,667."
+ ]
+}
